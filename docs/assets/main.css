@@ -3875,8 +3875,10 @@ main.hub ul li:hover {
   padding-bottom: 0;
 }
 
-.portfolio-work .work-case-copy dd li:before {
-  content: "→";
+.portfolio-work .work-case-copy dd li > .portfolio-list-arrow {
+  width: 1em;
+  height: 1em;
+  top: 0.25em;
   position: absolute;
   left: 0;
   color: #9a551c;
@@ -4273,11 +4275,10 @@ main.hub ul li:hover {
     gap: 4px;
     cursor: pointer;
   }
-  .portfolio-menu-toggle > span:not(.portfolio-menu-label) {
-    width: 14px;
-    height: 1px;
-    background: #08080a;
-    display: block;
+  .portfolio-menu-toggle > .portfolio-menu-icon {
+    width: 20px;
+    height: 20px;
+    color: #08080a;
   }
   .portfolio-menu-label {
     position: absolute;
@@ -5984,14 +5985,6 @@ main.hub ul li:hover {
   color: #c9cace;
 }
 
-.engineering-ai-boundaries li:before {
-  content: "→";
-  position: absolute;
-  left: 0;
-  color: #9a551c;
-  font-weight: 900;
-}
-
 .engineering-ai .text-link {
   display: inline-block;
   margin-top: 34px;
@@ -6556,3 +6549,22 @@ main.hub ul li:hover {
 }
 
 /*# sourceMappingURL=main.css.map */
+
+.portfolio-control-arrow {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.125em;
+}
+.portfolio-ui-arrow {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  flex: none;
+  margin-inline-start: 12px;
+  vertical-align: -1px;
+}
+.portfolio-footer-connect .portfolio-social-icon {
+  width: 15px;
+  height: 15px;
+}

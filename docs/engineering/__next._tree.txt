@@ -1,0 +1,11 @@
+:HL["/_next/static/chunks/2z4oplucyp5d7.css","style"]
+:HL["/assets/main.css","style"]
+:HL["/assets/portfolio-typography.css","style"]
+:HL["/assets/work-card-layout.css","style"]
+:HL["/assets/portfolio-journey-hotfix.css","style"]
+:HL["/assets/img/engineering-hero-decision-table.jpg","image"]
+:HL["/assets/img/work-engineering-desk.png","image"]
+:HL["/assets/img/engineering-ai-accountability-v2.png","image"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"engineering","h":96,"c":"$Q2"}]]
+0:{"b":"0zXHqubRQuUd4BhpARD0v","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
