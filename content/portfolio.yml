@@ -1,0 +1,3787 @@
+---
+site:
+  title: Jeferson Amorim | Programador sem fronteira
+  author: programadorsemfronteira
+  email: programadorsemfronteira@gmail.com
+  url: https://programadorsemfronteira.github.io
+  linkedin_username: jeferson-amorim
+  google_analytics: G-Q0F5NMBBHX
+pages:
+  home:
+    en:
+      layout: portfolio-home
+      title: Jeferson Amorim | Software Engineer / AI Engineer
+      lang: en
+      language_path: ''
+      copy:
+        skip: Skip to content
+        primary_navigation: Primary navigation
+        language_navigation: Language selection
+        work: WORK
+        journey: JOURNEY
+        engineering: ENGINEERING
+        writing: FIELD NOTES
+        connect: LET'S CONNECT
+        footer_blurb: Senior software engineer building web products, leading architecture,
+          and shipping software that makes a difference.
+        availability: AVAILABLE FOR SELECT OPPORTUNITIES
+        explore: EXPLORE
+        built_with_intent: Built with intent.
+        footer_topics: Systems thinking · Product engineering · AI as leverage
+    pt-br:
+      layout: portfolio-home
+      title: Jeferson Amorim | Engenheiro de Software / Engenheiro de IA
+      lang: pt-br
+      language_path: ''
+      copy:
+        skip: Ir para o conteúdo
+        primary_navigation: Navegação principal
+        language_navigation: Seleção de idioma
+        work: TRABALHOS
+        journey: JORNADA
+        engineering: ENGENHARIA
+        writing: ARTIGOS
+        connect: VAMOS CONVERSAR
+        footer_blurb: Engenheiro de software sênior construindo produtos web, liderando
+          arquitetura e entregando software que faz diferença.
+        availability: DISPONÍVEL PARA OPORTUNIDADES SELECIONADAS
+        explore: EXPLORAR
+        built_with_intent: Feito com intenção.
+        footer_topics: Pensamento sistêmico · Engenharia de produto · IA como alavanca
+    es:
+      layout: portfolio-home
+      title: Jeferson Amorim | Ingeniero de Software / Ingeniero de IA
+      lang: es
+      language_path: ''
+      copy:
+        skip: Saltar al contenido
+        primary_navigation: Navegación principal
+        language_navigation: Selección de idioma
+        work: TRABAJO
+        journey: RECORRIDO
+        engineering: INGENIERÍA
+        writing: NOTAS
+        connect: HABLEMOS
+        footer_blurb: Ingeniero de software sénior construyendo productos web, liderando
+          arquitectura y entregando software que marca una diferencia.
+        availability: DISPONIBLE PARA OPORTUNIDADES SELECCIONADAS
+        explore: EXPLORAR
+        built_with_intent: Hecho con intención.
+        footer_topics: Pensamiento sistémico · Ingeniería de producto · IA como palanca
+  work:
+    en:
+      layout: portfolio
+      title: Jeferson Amorim | Software Engineer / AI Engineer
+      lang: en
+      language_path: work/
+      enable_tag_filter: true
+      copy:
+        skip: Skip to content
+        primary_navigation: Primary navigation
+        language_navigation: Language selection
+        work: WORK
+        journey: JOURNEY
+        engineering: ENGINEERING
+        writing: FIELD NOTES
+        connect: LET'S CONNECT
+        footer_blurb: Senior software engineer building web products, leading architecture,
+          and shipping software that makes a difference.
+        availability: AVAILABLE FOR SELECT OPPORTUNITIES
+        explore: EXPLORE
+        built_with_intent: Built with intent.
+        footer_topics: Systems thinking · Product engineering · AI as leverage
+    pt-br:
+      layout: portfolio
+      title: Jeferson Amorim | Engenheiro de Software / Engenheiro de IA
+      lang: pt-br
+      language_path: work/
+      enable_tag_filter: true
+      copy:
+        skip: Ir para o conteúdo
+        primary_navigation: Navegação principal
+        language_navigation: Seleção de idioma
+        work: TRABALHOS
+        journey: JORNADA
+        engineering: ENGENHARIA
+        writing: ARTIGOS
+        connect: VAMOS CONVERSAR
+        footer_blurb: Engenheiro de software sênior construindo produtos web, liderando
+          arquitetura e entregando software que faz diferença.
+        availability: DISPONÍVEL PARA OPORTUNIDADES SELECIONADAS
+        explore: EXPLORAR
+        built_with_intent: Feito com intenção.
+        footer_topics: Pensamento sistêmico · Engenharia de produto · IA como alavanca
+    es:
+      layout: portfolio
+      title: Jeferson Amorim | Ingeniero de Software / Ingeniero de IA
+      lang: es
+      language_path: work/
+      enable_tag_filter: true
+      copy:
+        skip: Saltar al contenido
+        primary_navigation: Navegación principal
+        language_navigation: Selección de idioma
+        work: TRABAJO
+        journey: RECORRIDO
+        engineering: INGENIERÍA
+        writing: NOTAS
+        connect: HABLEMOS
+        footer_blurb: Ingeniero de software sénior construyendo productos web, liderando
+          arquitectura y entregando software que marca una diferencia.
+        availability: DISPONIBLE PARA OPORTUNIDADES SELECCIONADAS
+        explore: EXPLORAR
+        built_with_intent: Hecho con intención.
+        footer_topics: Pensamiento sistémico · Ingeniería de producto · IA como palanca
+  journey:
+    en:
+      layout: portfolio
+      title: Jeferson Amorim | Software Engineer / AI Engineer
+      lang: en
+      language_path: journey/
+      enable_timeline_navigation: true
+      copy:
+        skip: Skip to content
+        primary_navigation: Primary navigation
+        language_navigation: Language selection
+        work: WORK
+        journey: JOURNEY
+        engineering: ENGINEERING
+        writing: FIELD NOTES
+        connect: LET'S CONNECT
+        footer_blurb: Senior software engineer building web products, leading architecture,
+          and shipping software that makes a difference.
+        availability: AVAILABLE FOR SELECT OPPORTUNITIES
+        explore: EXPLORE
+        built_with_intent: Built with intent.
+        footer_topics: Systems thinking · Product engineering · AI as leverage
+    pt-br:
+      layout: portfolio
+      title: Jeferson Amorim | Engenheiro de Software / Engenheiro de IA
+      lang: pt-br
+      language_path: journey/
+      enable_timeline_navigation: true
+      copy:
+        skip: Pular para o conteúdo
+        primary_navigation: Navegação principal
+        language_navigation: Seleção de idioma
+        work: TRABALHO
+        journey: JORNADA
+        engineering: ENGENHARIA
+        writing: NOTAS
+        connect: VAMOS CONVERSAR
+        footer_blurb: Engenheiro de software sênior construindo produtos web, liderando
+          arquitetura e entregando software que faz diferença.
+        availability: DISPONÍVEL PARA OPORTUNIDADES SELECIONADAS
+        explore: EXPLORAR
+        built_with_intent: Construído com intenção.
+        footer_topics: Pensamento sistêmico · Engenharia de produto · IA como alavanca
+    es:
+      layout: portfolio
+      title: Jeferson Amorim | Ingeniero de Software / Ingeniero de IA
+      lang: es
+      language_path: journey/
+      enable_timeline_navigation: true
+      copy:
+        skip: Ir al contenido
+        primary_navigation: Navegación principal
+        language_navigation: Selección de idioma
+        work: TRABAJO
+        journey: RECORRIDO
+        engineering: INGENIERÍA
+        writing: NOTAS
+        connect: CONECTEMOS
+        footer_blurb: Ingeniero de software sénior que construye productos web, lidera
+          arquitectura y entrega software que marca la diferencia.
+        availability: DISPONIBLE PARA OPORTUNIDADES SELECCIONADAS
+        explore: EXPLORAR
+        built_with_intent: Construido con intención.
+        footer_topics: Pensamiento sistémico · Ingeniería de producto · IA como palanca
+  engineering:
+    en:
+      layout: portfolio
+      title: Engineering | Jeferson Amorim
+      description: How Jeferson Amorim approaches software architecture, reliable
+        delivery, AI-native engineering, and production ownership.
+      lang: en
+      language_path: engineering/
+      copy:
+        skip: Skip to content
+        primary_navigation: Primary navigation
+        language_navigation: Language selection
+        work: WORK
+        journey: JOURNEY
+        engineering: ENGINEERING
+        writing: FIELD NOTES
+        connect: LET'S CONNECT
+        footer_blurb: Senior software engineer building web products, leading architecture,
+          and shipping software that makes a difference.
+        availability: AVAILABLE FOR SELECT OPPORTUNITIES
+        explore: EXPLORE
+        built_with_intent: Built with intent.
+        footer_topics: Systems thinking · Product engineering · AI as leverage
+    pt-br:
+      layout: portfolio
+      title: Engenharia | Jeferson Amorim
+      description: Como Jeferson Amorim aborda arquitetura de software, entrega confiável,
+        engenharia nativa em IA e responsabilidade em produção.
+      lang: pt-br
+      language_path: engineering/
+      copy:
+        skip: Ir para o conteúdo
+        primary_navigation: Navegação principal
+        language_navigation: Seleção de idioma
+        work: TRABALHO
+        journey: JORNADA
+        engineering: ENGENHARIA
+        writing: ARTIGOS
+        connect: VAMOS CONVERSAR
+        footer_blurb: Engenheiro de software sênior construindo produtos web, liderando
+          arquitetura e entregando software que faz diferença.
+        availability: DISPONÍVEL PARA OPORTUNIDADES SELECIONADAS
+        explore: EXPLORAR
+        built_with_intent: Feito com intenção.
+        footer_topics: Pensamento sistêmico · Engenharia de produto · IA como alavanca
+    es:
+      layout: portfolio
+      title: Ingeniería | Jeferson Amorim
+      description: Cómo Jeferson Amorim aborda arquitectura de software, entrega confiable,
+        ingeniería nativa con IA y responsabilidad en producción.
+      lang: es
+      language_path: engineering/
+      copy:
+        skip: Ir al contenido
+        primary_navigation: Navegación principal
+        language_navigation: Selección de idioma
+        work: TRABAJO
+        journey: TRAYECTORIA
+        engineering: INGENIERÍA
+        writing: ARTÍCULOS
+        connect: HABLEMOS
+        footer_blurb: Ingeniero de software sénior que construye productos web, lidera
+          arquitectura y entrega software que marca la diferencia.
+        availability: DISPONIBLE PARA OPORTUNIDADES SELECCIONADAS
+        explore: EXPLORA
+        built_with_intent: Hecho con intención.
+        footer_topics: Pensamiento sistémico · Ingeniería de producto · IA como palanca
+portfolio:
+  tags:
+  - slug: typescript
+    name: TypeScript
+  - slug: react
+    name: React
+  - slug: nodejs
+    name: Node.js
+  - slug: aws
+    name: AWS
+  - slug: ai
+    name: AI
+  - slug: frontend
+    name: Frontend
+  - slug: backend
+    name: Backend
+  - slug: fullstack
+    name: Fullstack
+  en:
+    ui:
+      home_label: Jeferson Amorim home
+      menu: Menu
+      established: EST. 2008
+      principles: PROBLEMS · JUDGMENT · SYSTEMS
+    work_journey_chapters:
+    - 7
+    - 6
+    - 6
+    - 6
+    - 6
+    - 6
+    - 6
+    - 5
+    - 4
+    - 3
+    - 2
+    tag_labels:
+      ai: AI
+      fullstack: full-stack
+      frontend: front-end
+      backend: back-end
+      performance: performance
+      fast-paced delivery: fast-paced delivery
+      quality: quality
+      leadership: leadership
+      accessibility: accessibility
+      infrastructure: infrastructure
+    hero:
+      kicker_primary: AI ENGINEER
+      kicker_secondary: SENIOR SOFTWARE ENGINEER
+      title: SHIP SOFTWARE CREATE VALUE
+      title_lines:
+      - SHIP SOFTWARE
+      - CREATE VALUE
+      emphasis: with judgment.
+      description: Senior engineer with 20 years building and modernizing web products.
+        I lead architecture, full-stack delivery, cloud infrastructure, and AI-native
+        development from first decision through production.
+      work: EXPLORE MY WORK
+      contact: START A CONVERSATION
+      status: SYSTEM · 20 YEARS · SHIPPING
+      portrait_role: SOFTWARE ENGINEER · JUDGMENT
+      artifact_alt: Studio portrait of Jeferson Amorim
+    feature:
+      eyebrow: FEATURED APPROACH
+      title: AI-NATIVE DELIVERY
+      emphasis: with accountability.
+      description: I direct coding agents as parallel workstreams to accelerate delivery
+        while I retain end-to-end responsibility for architecture, quality, and what
+        ships to users.
+      primary: READ THE APPROACH
+      secondary: EXPLORE WORK
+      facts:
+      - Architecture and constraints first
+      - Parallel agent workstreams
+      - Security and correctness review
+      - Automated tests and CI
+      - Performance and incident response
+      - Final release accountability
+    capabilities:
+      eyebrow: WHAT I CARRY INTO THE ROOM
+      title: Breadth,
+      emphasis: with depth.
+      description: A senior engineer's job is holding the whole product in mind, from
+        users to infrastructure, from code to operations, and knowing which lever
+        to pull first. These disciplines compound.
+      link: HOW I THINK
+      items:
+      - title: Full-Stack Engineering
+        tag: fullstack
+        description: Modern web applications with React, TypeScript, Node.js and pragmatic
+          architecture.
+      - title: Cloud Architecture
+        tag: aws
+        description: Scalable, secure, and cost-aware systems on AWS.
+      - title: System Design
+        tag: backend
+        description: From first principles to production-ready architectures.
+      - title: AI-Native Engineering
+        tag: ai
+        description: Integrating LLMs and agentic workflows into real products.
+      - title: Technical Leadership
+        tag: leadership
+        description: Aligning teams, trade-offs, and technical direction.
+      - title: Production Quality
+        tag: quality
+        description: Testing, observability, incident response, and continuous improvement.
+      - title: Accessibility
+        tag: accessibility
+        description: Inclusive products that work for more people.
+      - title: AI as Leverage
+        tag: ai
+        description: Tools that multiply the impact of good engineering.
+    journey:
+      eyebrow: THE JOURNEY
+      title: Twenty years of building what lasts.
+      roles:
+      - period: 2026-NOW
+        title: Senior Software Engineer / AI Engineer · G2i
+        summary: Full-stack delivery and AI training environments under real delivery
+          pressure.
+      - period: 2023-2026
+        title: Senior Full-Stack Developer & AI Engineer · JDJ
+        summary: SaaS, AI products, AWS architecture and platform modernization.
+      - period: 2019-2023
+        title: Senior Software Engineer · Ceros
+        summary: Enterprise platform modernization, accessibility and scalable engineering
+          practice.
+    close:
+      eyebrow: END OF CHAPTER ONE
+      title: The next chapter
+      emphasis: is being written.
+      description: If your team is building something ambitious, I would love to hear
+        about it.
+      primary: LET’S CONNECT
+      secondary: READ FIELD NOTES
+    work_close:
+      eyebrow: END OF THE CASE STUDIES
+      title: The rest of the story
+      emphasis: lives in the journey.
+      primary: WALK THE TIMELINE
+      secondary: START A CONVERSATION
+    work:
+      kicker: SELECTED WORK
+      chapter: CHAPTER
+      title: Problems owned end to end,
+      title_lines:
+      - Problems owned
+      - end to end,
+      emphasis: with evidence.
+      description: A selection of systems, modernizations, and products shaped from
+        architecture through delivery.
+      filter_title: Explore work by technology
+      filter_help: Select multiple tags. Results use OR filtering and the URL stays
+        shareable.
+      screenshot: VIEW LIVE SYSTEM
+      read_chapter: READ THE CHAPTER
+      internal_carousel: Static screenshots of an internal system
+      hero_alt: An engineering workbench with architecture diagrams, a laptop, server
+        hardware, and measurement tools.
+      hero_legend: ENGINEERING · SYSTEMS · DELIVERY
+      established: EST. 2008
+      previous_image: Previous image
+      next_image: Next image
+      internal_screenshot: INTERNAL SCREENSHOT
+      stack: STACK
+    projects:
+    - type: AI ENGINEERING
+      title: G2i
+      description: Full-stack delivery for AI training environments, delegating code
+        creation to AI agents while personally ensuring security, accuracy, and final
+        delivery quality.
+      tags:
+      - ai
+      - typescript
+      - fullstack
+      - frontend
+      - backend
+      - performance
+      - fast-paced delivery
+      - quality
+      outcome: Accountable AI-native delivery
+      link: "#contact"
+      link_label: VIEW EXPERIENCE
+    - type: AI CUSTOMER SERVICE
+      title: Aiah
+      description: Resilient AI customer service on the Meta WhatsApp API, with guarded
+        LLM replies, human handoff, and outage recovery.
+      tags:
+      - typescript
+      - nodejs
+      - tailwind
+      - aws
+      - ai
+      - whatsapp-api
+      - frontend
+      - backend
+      - fullstack
+      - leadership
+      - quality
+      outcome: End-to-end AI product
+      link: "#contact"
+      link_label: VIEW CASE STUDY
+    - type: INTERNAL PLATFORM
+      title: Wolf Pro Link
+      description: Wolf Pro Link connects athletes with sports professionals and managers.
+        I prepared its application for cloud compute, built the AWS environment, and
+        automated delivery with infrastructure as code and CI/CD.
+      tags:
+      - typescript
+      - react
+      - nodejs
+      - aws
+      - frontend
+      - backend
+      - fullstack
+      - leadership
+      - quality
+      outcome: 60% fewer runtime errors · 3× concurrent users
+      link: "#contact"
+      link_label: VIEW CASE STUDY
+      internal: true
+    - type: LOGISTICS PLATFORM
+      title: Redestina
+      description: Redestina coordinates container transfers between port terminals.
+        I worked on arrival monitoring, ordered handoffs, and failure recovery while
+        mentoring junior developers through implementation and review.
+      tags:
+      - aws
+      - dynamodb
+      - sqs
+      - tailwind
+      - frontend
+      - backend
+      - fullstack
+      - quality
+      outcome: Secure, recoverable workflows
+      link: "#contact"
+      link_label: VIEW EXPERIENCE
+    - type: OPEN SOURCE
+      title: Rocketicons
+      description: An open-source icon toolkit I co-created and co-maintain with a
+        friend. Together, we built a CLI that adds selected React or React Native
+        components as local source, with Tailwind-compatible styling and a static
+        catalog.
+      tags:
+      - typescript
+      - react
+      - react-native
+      - nodejs
+      - tailwind
+      - frontend
+      - fullstack
+      - quality
+      outcome: Selected icons, local source
+      link: https://github.com/rocketclimb/rocketicons
+      link_label: VIEW REPOSITORY
+    - type: PAPER TRADING
+      title: Freedom
+      description: Freedom is a B3 research and paper-trading system I built around
+        reproducible evidence. Its active momentum strategy uses completed daily data,
+        risk controls, and a persistent simulated broker; experimental ML has no trade
+        authority.
+      tags:
+      - python
+      - fastapi
+      - postgresql
+      - redis
+      - backend
+      - quality
+      outcome: Auditable paper trading
+      link: "#contact"
+      link_label: VIEW EXPERIENCE
+    - type: MUSIC PLATFORM
+      title: Apolo Live
+      description: Built a platform where musicians could find gigs, connect, and
+        showcase their work, shaping the web experience for slower connections and
+        starting a shared web/mobile direction.
+      tags:
+      - react-native
+      - flutter
+      - ssr
+      - gcp
+      - performance
+      - frontend
+      - backend
+      - fullstack
+      - quality
+      outcome: Audience-led, search-visible platform
+      link: "#contact"
+      link_label: VIEW EXPERIENCE
+    - type: ENTERPRISE PLATFORM
+      title: Ceros
+      description: Modernized Ceros’s creative SaaS platform across API architecture,
+        React interfaces, accessibility, testing, and delivery tooling.
+      tags:
+      - typescript
+      - react
+      - nestjs
+      - nodejs
+      - docker
+      - terraform
+      - cloudflare
+      - frontend
+      - backend
+      - fullstack
+      - leadership
+      - quality
+      - accessibility
+      outcome: More accessible, maintainable platform
+      link: "#contact"
+      link_label: VIEW CASE STUDY
+    - type: PLATFORM MODERNIZATION
+      title: Crossover
+      description: Modernized a legacy HR platform, integrated IBM Watson into education,
+        and made delivery more repeatable through CI/CD, containers, and Azure infrastructure
+        research.
+      tags:
+      - angularjs
+      - docker
+      - azure
+      - sql-server
+      - ibm-watson
+      - frontend
+      - backend
+      - fullstack
+      - leadership
+      - quality
+      outcome: Modernized systems and delivery
+      link: "#contact"
+      link_label: VIEW EXPERIENCE
+    - type: GAMES PLATFORM
+      title: Level Up Games
+      description: At Brazil’s then-largest online-game publisher, I led a six-person
+        team and made dedicated servers more efficient under thousands of simultaneous
+        requests.
+      tags:
+      - php
+      - dotnet
+      - angularjs
+      - yii
+      - tux
+      - apache
+      - varnish
+      - nginx
+      - jenkins
+      - frontend
+      - backend
+      - fullstack
+      - leadership
+      - quality
+      outcome: High-traffic platform and team growth
+      link: "#contact"
+      link_label: VIEW EXPERIENCE
+    - type: PUBLIC-SECTOR INFRASTRUCTURE
+      title: Consoft
+      description: At Consoft, supported São Paulo State Department of Finance infrastructure
+        and built a PHP/MySQL process-status tool across a mixed server and network
+        environment.
+      tags:
+      - php
+      - mysql
+      - windows-server
+      - active-directory
+      - linux
+      - dns
+      - solaris
+      - tcp-ip
+      - infrastructure
+      - backend
+      outcome: Infrastructure-to-software foundation
+      link: "#contact"
+      link_label: VIEW EXPERIENCE
+  pt-br:
+    ui:
+      home_label: Página inicial de Jeferson Amorim
+      menu: Menu
+      established: DESDE 2008
+      principles: PROBLEMAS · CRITÉRIO · SISTEMAS
+    work_journey_chapters:
+    - 7
+    - 6
+    - 6
+    - 6
+    - 6
+    - 6
+    - 6
+    - 5
+    - 4
+    - 3
+    - 2
+    tag_labels:
+      ai: IA
+      fullstack: full-stack
+      frontend: front-end
+      backend: back-end
+      performance: desempenho
+      fast-paced delivery: entrega rápida
+      quality: qualidade
+      leadership: liderança
+      accessibility: acessibilidade
+      infrastructure: infraestrutura
+    hero:
+      kicker_primary: ENGENHEIRO DE IA
+      kicker_secondary: ENGENHEIRO DE SOFTWARE SÊNIOR
+      title: SOFTWARE QUE GERA VALOR
+      title_lines:
+      - SOFTWARE
+      - QUE GERA VALOR
+      emphasis: com critério.
+      description: Engenheiro sênior com 20 anos construindo e modernizando produtos
+        web. Lidero arquitetura, desenvolvimento full-stack, infraestrutura em nuvem
+        e desenvolvimento nativo em IA da primeira decisão à produção.
+      work: EXPLORAR MEU TRABALHO
+      contact: INICIAR CONVERSA
+      status: SISTEMA · 20 ANOS · ENTREGANDO
+      portrait_role: ENGENHEIRO DE SOFTWARE · CRITÉRIO
+      artifact_alt: Retrato de estúdio de Jeferson Amorim
+    feature:
+      eyebrow: ABORDAGEM EM DESTAQUE
+      title: ENTREGA NATIVA EM IA
+      emphasis: com responsabilidade.
+      description: Delego a criação de código com escopo definido a agentes de programação
+        para acelerar entregas, mantendo pessoalmente a responsabilidade pela arquitetura,
+        segurança, precisão, qualidade e pelo que chega aos usuários.
+      primary: LER A ABORDAGEM
+      secondary: EXPLORAR TRABALHO
+      facts:
+      - Arquitetura e restrições primeiro
+      - Fluxos focados com agentes
+      - Revisão de segurança e precisão
+      - Testes automatizados e CI
+      - Performance e resposta a incidentes
+      - Responsabilidade final pela entrega
+    capabilities:
+      eyebrow: O QUE LEVO PARA A SALA
+      title: Amplitude,
+      emphasis: com profundidade.
+      description: O trabalho de um engenheiro sênior é manter o produto inteiro em
+        mente, dos usuários à infraestrutura, do código à operação, e saber qual alavanca
+        usar primeiro.
+      link: COMO PENSO
+      items:
+      - title: Engenharia Full-Stack
+        tag: fullstack
+        description: Aplicações modernas com React, TypeScript, Node.js e arquitetura
+          pragmática.
+      - title: Arquitetura em Nuvem
+        tag: aws
+        description: Sistemas escaláveis, seguros e conscientes de custo na AWS.
+      - title: Design de Sistemas
+        tag: backend
+        description: De primeiros princípios a arquiteturas prontas para produção.
+      - title: Engenharia Nativa em IA
+        tag: ai
+        description: LLMs e fluxos agênticos em produtos reais.
+      - title: Liderança Técnica
+        tag: leadership
+        description: Alinhamento de times, escolhas e direção técnica.
+      - title: Qualidade em Produção
+        tag: quality
+        description: Testes, observabilidade, incidentes e melhoria contínua.
+      - title: Acessibilidade
+        tag: accessibility
+        description: Produtos inclusivos que funcionam para mais pessoas.
+      - title: IA como Alavanca
+        tag: ai
+        description: Ferramentas que multiplicam engenharia de qualidade.
+    journey:
+      eyebrow: A JORNADA
+      title: Vinte anos construindo o que permanece.
+      roles:
+      - period: 2026-HOJE
+        title: Engenheiro de Software Sênior / Engenheiro de IA · G2i
+        summary: Entrega full-stack e ambientes de treinamento de IA sob pressão real.
+      - period: 2023-2026
+        title: Desenvolvedor Full-Stack Sênior / Engenheiro de IA · JDJ
+        summary: SaaS, produtos de IA, arquitetura AWS e modernização.
+      - period: 2019-2023
+        title: Engenheiro de Software Sênior · Ceros
+        summary: Modernização corporativa, acessibilidade e prática escalável.
+    close:
+      eyebrow: FIM DO CAPÍTULO UM
+      title: O próximo capítulo
+      emphasis: está sendo escrito.
+      description: Se seu time está construindo algo ambicioso, adoraria conversar.
+      primary: VAMOS CONVERSAR
+      secondary: LER ARTIGOS
+    work_close:
+      eyebrow: FIM DOS ESTUDOS DE CASO
+      title: O resto da história
+      emphasis: está na jornada.
+      primary: PERCORRER A LINHA DO TEMPO
+      secondary: INICIAR UMA CONVERSA
+    work:
+      kicker: TRABALHOS SELECIONADOS
+      chapter: CAPÍTULO
+      title: DO PROBLEMA À ENTREGA
+      title_lines:
+      - DO PROBLEMA
+      - À ENTREGA
+      emphasis: com evidências.
+      description: Uma seleção de sistemas, modernizações e produtos, da arquitetura
+        à entrega.
+      filter_title: Explore por tecnologia
+      filter_help: Selecione múltiplas tags. Os resultados usam filtro OU e a URL
+        pode ser compartilhada.
+      screenshot: VER SISTEMA
+      read_chapter: LER O CAPÍTULO
+      internal_carousel: Capturas estáticas de sistema interno
+      hero_alt: Uma bancada de engenharia com diagramas de arquitetura, notebook,
+        servidor e instrumentos de medição.
+      hero_legend: ENGENHARIA · SISTEMAS · ENTREGA
+      established: DESDE 2008
+      previous_image: Imagem anterior
+      next_image: Próxima imagem
+      internal_screenshot: CAPTURA DE TELA INTERNA
+      stack: TECNOLOGIAS
+    projects:
+    - type: ENGENHARIA DE IA
+      title: G2i
+      description: Entrega full-stack para ambientes de treinamento de IA, delegando
+        a criação de código a agentes de IA e garantindo pessoalmente segurança, precisão
+        e qualidade da entrega final.
+      tags:
+      - ai
+      - typescript
+      - fullstack
+      - frontend
+      - backend
+      - performance
+      - fast-paced delivery
+      - quality
+      outcome: Entrega nativa em IA com responsabilidade
+      link: "#contact"
+      link_label: VER EXPERIÊNCIA
+    - type: ATENDIMENTO COM IA
+      title: Aiah
+      description: Atendimento com IA resiliente pela API do WhatsApp da Meta, com
+        respostas protegidas, transferência humana e recuperação após falhas.
+      tags:
+      - typescript
+      - nodejs
+      - tailwind
+      - aws
+      - ai
+      - whatsapp-api
+      - frontend
+      - backend
+      - fullstack
+      - leadership
+      - quality
+      outcome: Produto de IA de ponta a ponta
+      link: "#contact"
+      link_label: VER ESTUDO
+    - type: PLATAFORMA INTERNA
+      title: Wolf Pro Link
+      description: A Wolf Pro Link conecta atletas a profissionais e gestores do esporte.
+        Preparei a aplicação para computação em nuvem, construí o ambiente AWS e automatizei
+        a entrega com infraestrutura como código e CI/CD.
+      tags:
+      - typescript
+      - react
+      - nodejs
+      - aws
+      - frontend
+      - backend
+      - fullstack
+      - leadership
+      - quality
+      outcome: 60% menos erros · 3× mais usuários
+      link: "#contact"
+      link_label: VER ESTUDO
+      internal: true
+    - type: PLATAFORMA LOGÍSTICA
+      title: Redestina
+      description: A Redestina coordena transferências de contêineres entre terminais
+        portuários. Trabalhei no monitoramento de chegadas, nas etapas ordenadas e
+        na recuperação de falhas, enquanto orientava desenvolvedores juniores na implementação
+        e revisão.
+      tags:
+      - aws
+      - dynamodb
+      - sqs
+      - tailwind
+      - frontend
+      - backend
+      - fullstack
+      - quality
+      outcome: Fluxos seguros e recuperáveis
+      link: "#contact"
+      link_label: VER EXPERIÊNCIA
+    - type: CÓDIGO ABERTO
+      title: Rocketicons
+      description: Um kit de código aberto que criei e mantenho com um amigo, dividindo
+        as responsabilidades. Juntos, criamos uma CLI que adiciona apenas os componentes
+        escolhidos ao código de projetos React ou React Native, com estilos compatíveis
+        com Tailwind e catálogo estático.
+      tags:
+      - typescript
+      - react
+      - react-native
+      - nodejs
+      - tailwind
+      - frontend
+      - fullstack
+      - quality
+      outcome: Ícones escolhidos, código local
+      link: https://github.com/rocketclimb/rocketicons
+      link_label: VER REPOSITÓRIO
+    - type: NEGOCIAÇÃO SIMULADA
+      title: Freedom
+      description: Freedom é um sistema de pesquisa e negociação simulada para a B3
+        que construí sobre evidências reproduzíveis. A estratégia ativa de tendência
+        usa dados diários fechados, controles de risco e uma corretora simulada persistente;
+        o ML experimental não decide operações.
+      tags:
+      - python
+      - fastapi
+      - postgresql
+      - redis
+      - backend
+      - quality
+      outcome: Negociação simulada auditável
+      link: "#contact"
+      link_label: VER EXPERIÊNCIA
+    - type: PLATAFORMA MUSICAL
+      title: Apolo Live
+      description: Construí uma plataforma para músicos encontrarem apresentações,
+        criarem conexões e mostrarem seu trabalho, adaptando a experiência web a conexões
+        lentas e iniciando uma evolução para web e dispositivos móveis.
+      tags:
+      - react-native
+      - flutter
+      - ssr
+      - gcp
+      - performance
+      - frontend
+      - backend
+      - fullstack
+      - quality
+      outcome: Plataforma guiada pelo público
+      link: "#contact"
+      link_label: VER EXPERIÊNCIA
+    - type: PLATAFORMA CORPORATIVA
+      title: Ceros
+      description: Modernizei a plataforma SaaS criativa da Ceros em arquitetura de
+        APIs, interfaces React, acessibilidade, testes e ferramentas de entrega.
+      tags:
+      - typescript
+      - react
+      - nestjs
+      - nodejs
+      - docker
+      - terraform
+      - cloudflare
+      - frontend
+      - backend
+      - fullstack
+      - leadership
+      - quality
+      - accessibility
+      outcome: Plataforma mais acessível e sustentável
+      link: "#contact"
+      link_label: VER ESTUDO
+    - type: MODERNIZAÇÃO DE PLATAFORMA
+      title: Crossover
+      description: Modernizei uma plataforma legada de RH, integrei IBM Watson à educação
+        e tornei as entregas mais reproduzíveis com CI/CD, contêineres e pesquisa
+        de infraestrutura Azure.
+      tags:
+      - angularjs
+      - docker
+      - azure
+      - sql-server
+      - ibm-watson
+      - frontend
+      - backend
+      - fullstack
+      - leadership
+      - quality
+      outcome: Sistemas e entregas modernizados
+      link: "#contact"
+      link_label: VER EXPERIÊNCIA
+    - type: PLATAFORMA DE JOGOS
+      title: Level Up Games
+      description: Na então maior publicadora de jogos online do Brasil, liderei uma
+        equipe de seis pessoas e tornei servidores dedicados mais eficientes sob milhares
+        de requisições simultâneas.
+      tags:
+      - php
+      - dotnet
+      - angularjs
+      - yii
+      - tux
+      - apache
+      - varnish
+      - nginx
+      - jenkins
+      - frontend
+      - backend
+      - fullstack
+      - leadership
+      - quality
+      outcome: Plataforma de alto tráfego e crescimento da equipe
+      link: "#contact"
+      link_label: VER EXPERIÊNCIA
+    - type: INFRAESTRUTURA PÚBLICA
+      title: Consoft
+      description: Na Consoft, apoiei a infraestrutura da Secretaria da Fazenda de
+        São Paulo e criei uma ferramenta de acompanhamento de processos em PHP/MySQL
+        em um ambiente misto de servidores e redes.
+      tags:
+      - php
+      - mysql
+      - windows-server
+      - active-directory
+      - linux
+      - dns
+      - solaris
+      - tcp-ip
+      - infrastructure
+      - backend
+      outcome: Base em infraestrutura e software
+      link: "#contact"
+      link_label: VER EXPERIÊNCIA
+  es:
+    ui:
+      home_label: Página de inicio de Jeferson Amorim
+      menu: Menú
+      established: DESDE 2008
+      principles: PROBLEMAS · CRITERIO · SISTEMAS
+    work_journey_chapters:
+    - 7
+    - 6
+    - 6
+    - 6
+    - 6
+    - 6
+    - 6
+    - 5
+    - 4
+    - 3
+    - 2
+    tag_labels:
+      ai: IA
+      fullstack: full-stack
+      frontend: front-end
+      backend: back-end
+      performance: rendimiento
+      fast-paced delivery: entrega rápida
+      quality: calidad
+      leadership: liderazgo
+      accessibility: accesibilidad
+      infrastructure: infraestructura
+    hero:
+      kicker_primary: INGENIERO DE IA
+      kicker_secondary: INGENIERO DE SOFTWARE SÉNIOR
+      title: SOFTWARE QUE CREA VALOR
+      title_lines:
+      - SOFTWARE
+      - QUE CREA VALOR
+      emphasis: con criterio.
+      description: Ingeniero sénior con 20 años construyendo y modernizando productos
+        web. Lidero arquitectura, desarrollo full-stack, infraestructura en la nube
+        y desarrollo nativo con IA desde la primera decisión hasta producción.
+      work: EXPLORAR MI TRABAJO
+      contact: INICIAR CONVERSACIÓN
+      status: SISTEMA · 20 AÑOS · ENTREGANDO
+      portrait_role: INGENIERO DE SOFTWARE · CRITERIO
+      artifact_alt: Retrato de estudio de Jeferson Amorim
+    feature:
+      eyebrow: ENFOQUE DESTACADO
+      title: ENTREGA NATIVA CON IA
+      emphasis: con responsabilidad.
+      description: Delego la creación de código con alcance definido a agentes de
+        programación para acelerar entregas, manteniendo personalmente la responsabilidad
+        por la arquitectura, seguridad, precisión, calidad y lo que llega a los usuarios.
+      primary: LEER EL ENFOQUE
+      secondary: EXPLORAR TRABAJO
+      facts:
+      - Arquitectura y restricciones primero
+      - Flujos enfocados con agentes
+      - Revisión de seguridad y precisión
+      - Pruebas automatizadas y CI
+      - Rendimiento y respuesta a incidentes
+      - Responsabilidad final de la entrega
+    capabilities:
+      eyebrow: LO QUE APORTO A LA SALA
+      title: Amplitud,
+      emphasis: con profundidad.
+      description: El trabajo de un ingeniero sénior es sostener el producto entero
+        en mente, de los usuarios a la infraestructura, del código a las operaciones,
+        y saber qué palanca usar primero.
+      link: CÓMO PIENSO
+      items:
+      - title: Ingeniería Full-Stack
+        tag: fullstack
+        description: Aplicaciones modernas con React, TypeScript, Node.js y arquitectura
+          pragmática.
+      - title: Arquitectura en la Nube
+        tag: aws
+        description: Sistemas escalables, seguros y conscientes de costo en AWS.
+      - title: Diseño de Sistemas
+        tag: backend
+        description: De primeros principios a arquitecturas listas para producción.
+      - title: Ingeniería Nativa con IA
+        tag: ai
+        description: LLMs y flujos agénticos en productos reales.
+      - title: Liderazgo Técnico
+        tag: leadership
+        description: Alineando equipos, decisiones y dirección técnica.
+      - title: Calidad en Producción
+        tag: quality
+        description: Pruebas, observabilidad, incidentes y mejora continua.
+      - title: Accesibilidad
+        tag: accessibility
+        description: Productos inclusivos que funcionan para más personas.
+      - title: IA como Palanca
+        tag: ai
+        description: Herramientas que multiplican buena ingeniería.
+    journey:
+      eyebrow: EL VIAJE
+      title: Veinte años construyendo lo que perdura.
+      roles:
+      - period: 2026-AHORA
+        title: Ingeniero de Software Sénior / Ingeniero de IA · G2i
+        summary: Entrega full-stack y entornos de entrenamiento de IA bajo presión
+          real.
+      - period: 2023-2026
+        title: Desarrollador Full-Stack Sénior / Ingeniero de IA · JDJ
+        summary: SaaS, productos de IA, arquitectura AWS y modernización.
+      - period: 2019-2023
+        title: Ingeniero de Software Sénior · Ceros
+        summary: Modernización empresarial, accesibilidad y práctica escalable.
+    close:
+      eyebrow: FIN DEL CAPÍTULO UNO
+      title: El próximo capítulo
+      emphasis: se está escribiendo.
+      description: Si tu equipo está construyendo algo ambicioso, me encantaría conversar.
+      primary: HABLEMOS
+      secondary: LEER NOTAS
+    work_close:
+      eyebrow: FIN DE LOS CASOS DE ESTUDIO
+      title: El resto de la historia
+      emphasis: está en la trayectoria.
+      primary: RECORRER LA CRONOLOGÍA
+      secondary: INICIAR UNA CONVERSACIÓN
+    work:
+      kicker: TRABAJO SELECCIONADO
+      chapter: CAPÍTULO
+      title: DEL PROBLEMA A LA ENTREGA
+      title_lines:
+      - DEL PROBLEMA
+      - A LA ENTREGA
+      emphasis: con evidencia.
+      description: Una selección de sistemas, modernizaciones y productos, desde la
+        arquitectura hasta la entrega.
+      filter_title: Explora por tecnología
+      filter_help: Selecciona múltiples etiquetas. Los resultados usan filtro O y
+        la URL se puede compartir.
+      screenshot: VER SISTEMA
+      read_chapter: LEER EL CAPÍTULO
+      internal_carousel: Capturas estáticas de sistema interno
+      hero_alt: Una mesa de ingeniería con diagramas de arquitectura, un portátil,
+        un servidor e instrumentos de medición.
+      hero_legend: INGENIERÍA · SISTEMAS · ENTREGA
+      established: DESDE 2008
+      previous_image: Imagen anterior
+      next_image: Imagen siguiente
+      internal_screenshot: CAPTURA DE PANTALLA INTERNA
+      stack: TECNOLOGÍAS
+    projects:
+    - type: INGENIERÍA DE IA
+      title: G2i
+      description: Entrega full-stack para entornos de entrenamiento de IA, delegando
+        la creación de código a agentes de IA y garantizando personalmente la seguridad,
+        precisión y calidad de la entrega final.
+      tags:
+      - ai
+      - typescript
+      - fullstack
+      - frontend
+      - backend
+      - performance
+      - fast-paced delivery
+      - quality
+      outcome: Entrega nativa con IA y responsabilidad
+      link: "#contact"
+      link_label: VER EXPERIENCIA
+    - type: ATENCIÓN CON IA
+      title: Aiah
+      description: Atención con IA resiliente mediante la API de WhatsApp de Meta,
+        con respuestas protegidas, transferencia a una persona y recuperación tras
+        fallos.
+      tags:
+      - typescript
+      - nodejs
+      - tailwind
+      - aws
+      - ai
+      - whatsapp-api
+      - frontend
+      - backend
+      - fullstack
+      - leadership
+      - quality
+      outcome: Producto de IA de punta a punta
+      link: "#contact"
+      link_label: VER CASO
+    - type: PLATAFORMA INTERNA
+      title: Wolf Pro Link
+      description: Wolf Pro Link conecta a los atletas con profesionales y gestores
+        deportivos. Preparé la aplicación para la nube, construí el entorno de AWS
+        y automaticé las entregas con infraestructura como código y CI/CD.
+      tags:
+      - typescript
+      - react
+      - nodejs
+      - aws
+      - frontend
+      - backend
+      - fullstack
+      - leadership
+      - quality
+      outcome: 60% menos errores · 3× más usuarios
+      link: "#contact"
+      link_label: VER CASO
+      internal: true
+    - type: PLATAFORMA LOGÍSTICA
+      title: Redestina
+      description: Redestina coordina traslados de contenedores entre terminales portuarias.
+        Trabajé en el monitoreo de llegadas, los pasos ordenados y la recuperación
+        ante fallos, mientras orientaba a desarrolladores júnior en la implementación
+        y revisión.
+      tags:
+      - aws
+      - dynamodb
+      - sqs
+      - tailwind
+      - frontend
+      - backend
+      - fullstack
+      - quality
+      outcome: Flujos seguros y recuperables
+      link: "#contact"
+      link_label: VER EXPERIENCIA
+    - type: CÓDIGO ABIERTO
+      title: Rocketicons
+      description: Un kit de iconos de código abierto que creé y mantengo con un amigo,
+        compartiendo responsabilidades. Juntos, creamos una CLI que añade solo los
+        componentes elegidos al código de proyectos React o React Native, con estilos
+        compatibles con Tailwind y un catálogo estático.
+      tags:
+      - typescript
+      - react
+      - react-native
+      - nodejs
+      - tailwind
+      - frontend
+      - fullstack
+      - quality
+      outcome: Iconos elegidos, código local
+      link: https://github.com/rocketclimb/rocketicons
+      link_label: VER REPOSITORIO
+    - type: OPERACIONES SIMULADAS
+      title: Freedom
+      description: Freedom es un sistema de investigación y operaciones simuladas
+        para B3 que construí sobre evidencia reproducible. La estrategia activa de
+        tendencia usa datos diarios cerrados, controles de riesgo y un intermediario
+        simulado persistente; el ML experimental no decide operaciones.
+      tags:
+      - python
+      - fastapi
+      - postgresql
+      - redis
+      - backend
+      - quality
+      outcome: Operaciones simuladas auditables
+      link: "#contact"
+      link_label: VER EXPERIENCIA
+    - type: PLATAFORMA MUSICAL
+      title: Apolo Live
+      description: Construí una plataforma para que músicos encontraran actuaciones,
+        conectaran y mostraran su trabajo, adaptando la experiencia web a conexiones
+        lentas e iniciando una evolución web/móvil.
+      tags:
+      - react-native
+      - flutter
+      - ssr
+      - gcp
+      - performance
+      - frontend
+      - backend
+      - fullstack
+      - quality
+      outcome: Plataforma guiada por la audiencia
+      link: "#contact"
+      link_label: VER EXPERIENCIA
+    - type: PLATAFORMA EMPRESARIAL
+      title: Ceros
+      description: Modernicé la plataforma SaaS creativa de Ceros en arquitectura
+        de API, interfaces React, accesibilidad, pruebas y herramientas de entrega.
+      tags:
+      - typescript
+      - react
+      - nestjs
+      - nodejs
+      - docker
+      - terraform
+      - cloudflare
+      - frontend
+      - backend
+      - fullstack
+      - leadership
+      - quality
+      - accessibility
+      outcome: Plataforma más accesible y sostenible
+      link: "#contact"
+      link_label: VER CASO
+    - type: MODERNIZACIÓN DE PLATAFORMA
+      title: Crossover
+      description: Modernicé una plataforma heredada de RR. HH., integré IBM Watson
+        en educación e hice más reproducibles las entregas con CI/CD, contenedores
+        e investigación de infraestructura Azure.
+      tags:
+      - angularjs
+      - docker
+      - azure
+      - sql-server
+      - ibm-watson
+      - frontend
+      - backend
+      - fullstack
+      - leadership
+      - quality
+      outcome: Sistemas y entregas modernizados
+      link: "#contact"
+      link_label: VER EXPERIENCIA
+    - type: PLATAFORMA DE JUEGOS
+      title: Level Up Games
+      description: En la entonces mayor editora de juegos online de Brasil, lideré
+        un equipo de seis personas e hice más eficientes los servidores dedicados
+        ante miles de solicitudes simultáneas.
+      tags:
+      - php
+      - dotnet
+      - angularjs
+      - yii
+      - tux
+      - apache
+      - varnish
+      - nginx
+      - jenkins
+      - frontend
+      - backend
+      - fullstack
+      - leadership
+      - quality
+      outcome: Plataforma de alto tráfico y crecimiento del equipo
+      link: "#contact"
+      link_label: VER EXPERIENCIA
+    - type: INFRAESTRUCTURA PÚBLICA
+      title: Consoft
+      description: En Consoft, apoyé la infraestructura de la Secretaría de Hacienda
+        de São Paulo y desarrollé una herramienta de seguimiento de procesos en PHP/MySQL
+        en un entorno mixto de servidores y redes.
+      tags:
+      - php
+      - mysql
+      - windows-server
+      - active-directory
+      - linux
+      - dns
+      - solaris
+      - tcp-ip
+      - infrastructure
+      - backend
+      outcome: Base en infraestructura y software
+      link: "#contact"
+      link_label: VER EXPERIENCIA
+timeline:
+  en:
+    eyebrow_number: '02'
+    eyebrow_period: 1990s → NOW · BUILT, NOT GIVEN
+    title: |-
+      I DIDN'T INHERIT
+      A PATH INTO
+    emphasis: technology. I built one.
+    description: I was born in a favela in a small Brazilian town, without an obvious
+      path into technology. What I had was curiosity, teachers who recognized it,
+      and the conviction that learning could change the direction of my life.
+    navigation_label: Journey chapter navigation
+    timeline_label: Life and career timeline
+    image_alt: A winding mountain road at dawn, moving through mist toward the horizon.
+    image_legend: ONE ROAD · NO SHORTCUTS
+    established: DRIVEN BY CURIOSITY
+    chapter_label: CH.
+    problem_label: 'THE CHALLENGE:'
+    learned_label: WHAT I LEARNED
+    mindset_label: MINDSET FORGED
+    technology_label: TECH
+    transition: The next chapter called for a wider system.
+    work_link: SEE THE WORK
+    image_alts:
+    - A late-1990s home computer and handwritten programming notes.
+    - An early home network lab with cables, a switch, and a system diagram.
+    - A game-platform engineering desk with delivery and operations tools.
+    - A remote cloud-architecture workstation with deployment sketches.
+    - An accessibility and product-platform workbench with component tokens.
+    - Early product sketches, a prototype, and launch-planning tools.
+    - An AI-native engineering workstation with a human final review.
+    close:
+      eyebrow: THE NEXT CHAPTER
+      title: The technology keeps changing.
+      emphasis: What it made possible changed everything.
+      description: I began this journey believing technology could transform my life.
+        It did. The kid from a favela in a small town became an engineer whose work
+        crossed borders. I traveled through Brazil and the world, built a home and
+        a family, became the father of an amazing child, and gained the ability to
+        support my parents and the people I love. Those achievements are not separate
+        from my professional journey. They are the reason it matters.
+    chapters:
+    - period: 1990s-EARLY 2000s
+      nav_year: 1990s
+      eyebrow: ACCESS · CURIOSITY · SELF-DIRECTION
+      title: The first system I had to build was my own future.
+      role: STUDENT / TEACHER / SELF-DIRECTED TECHNOLOGIST
+      problem: Access to technology was scarce, and there was no established path
+        waiting for me.
+      story:
+      - Teachers noticed my dedication and helped me enter public computer programs.
+        One opportunity led to another, until I found myself learning BASIC and QBasic
+        without yet realizing that I had started learning how to program.
+      - 'My first computer outside an institution was an old XT that an uncle brought
+        home. I played Carmen Sandiego, of course, but I also wanted to understand
+        what happened before the game appeared: how the machine started, where its
+        limits came from, and what made the system work.'
+      - Later, I studied data processing, learned Clipper, and started building a
+        system for a neighborhood community center. I took apart and rebuilt my first
+        computer, installed Linux, recompiled its kernel to make a soft modem work,
+        and built a home network. Before being paid to work in technology, I was already
+        learning, building, troubleshooting, and teaching it.
+      learned: You do not need perfect conditions to begin. You need curiosity, persistence,
+        and the courage to work beyond what you already know.
+      mindset: My starting point does not determine how far I can go.
+      tech:
+      - BASIC
+      - QBasic
+      - Clipper
+      - Linux
+      - Hardware
+      - Networking
+      tags: backend,infrastructure
+    - period: EARLY CAREER
+      nav_year: START
+      eyebrow: INFRASTRUCTURE · OPERATIONS · FIRST BREAK
+      title: I earned the opportunity before I was ready for it.
+      role: INFRASTRUCTURE AND TECHNICAL SUPPORT · CONSOFT
+      problem: My first technology role required Windows networking and Windows NT.
+        I knew neither.
+      story:
+      - I convinced one friend to bring a computer to my house, borrowed a switch
+        from another, and built a Windows network so I could experiment before the
+        interview. I got the job. Then I spent my first day building a Windows NT
+        practice environment and teaching myself how to do the work.
+      - Supporting infrastructure for the São Paulo State Department of Finance gave
+        me a view many developers encounter much later. I worked with networks, routing,
+        DNS, web and mail servers, databases, operating systems, and production support.
+        I also built a PHP and MySQL process-tracking tool. Infrastructure gave me
+        the foundation. Software showed me how much more I could create with it.
+      learned: Applications do not live in isolation. Behind every line of code is
+        an operating system, a network, a database, a security boundary, and someone
+        depending on all of it to work.
+      mindset: Learn the whole system, especially the parts other people overlook.
+      tech:
+      - TCP/IP
+      - DNS
+      - Linux
+      - Windows Server
+      - Active Directory
+      - Solaris
+      - PHP
+      - MySQL
+      tags: infrastructure,backend
+    - period: 2008-2016
+      nav_year: '2008'
+      eyebrow: DEVELOPMENT · SCALE · LEADERSHIP
+      title: I joined as a developer. I grew into an owner.
+      role: PHP DEVELOPER → .NET DEVELOPER → LEAD DEVELOPER · LEVEL UP GAMES
+      problem: One of Brazil's largest online-game publishers needed to serve players,
+        payments, support, e-commerce, and large downloads under intense demand.
+      story:
+      - My infrastructure background changed the way I approached software. When servers
+        struggled under traffic, I could follow the problem across the network, web
+        server, cache, database, and deployment environment. I built the CMS that
+        gave editors access to site content, worked with marketing to launch campaigns,
+        and delivered an early banner-serving system for the game websites. As web
+        architecture owner, I carried SEO, accessibility, responsive and mobile-first
+        development, and performance measurement with Google Analytics, Tag Manager,
+        PageSpeed Insights, and Core Web Vitals. I began mentoring a junior developer,
+        moved to the .NET team closer to the core business, and eventually led a six-person
+        team while managing projects and delivery.
+      - Soon after joining, I identified security weaknesses and proposed mitigations.
+        I was technically right, but I had not yet learned how to turn knowledge into
+        organizational action. When the company was later attacked, I joined the incident
+        response effort. Discovering a risk is only the beginning. A leader must communicate
+        it in a way that makes action possible.
+      learned: Engineering leadership is helping people understand the problem, make
+        better decisions, and move together when the stakes are real.
+      mindset: Own the outcome, not only the implementation.
+      tech:
+      - PHP
+      - ".NET"
+      - C#
+      - AngularJS
+      - Yii
+      - Apache
+      - Nginx
+      - Varnish
+      - Jenkins
+      tags: fullstack,backend,leadership,quality
+    - period: 2016-2019
+      nav_year: '2016'
+      eyebrow: GLOBAL DELIVERY · DEVOPS · ARCHITECTURE
+      title: My work crossed borders before I did.
+      role: FRONTEND DEVELOPER / DEVOPS ENGINEER / SOFTWARE ARCHITECT · CROSSOVER
+      problem: Global teams needed to modernize long-lived enterprise systems without
+        disrupting the people already depending on them.
+      story:
+      - Crossover was my first experience working for a US company. I worked across
+        frontend development, DevOps, cloud infrastructure, and software architecture,
+        deepening my experience with Docker, Azure, AWS, CI/CD, Terraform, and enterprise
+        modernization.
+      - The role changed how I thought about architecture. A good idea was not enough.
+        I had to make the reasoning visible, test assumptions, build proofs of concept,
+        and give distributed teams evidence they could use to move forward.
+      learned: Architecture is not authority. It is the practice of turning ambiguity
+        into decisions a team can understand, test, and execute.
+      mindset: Make the direction clear enough for others to build on it.
+      tech:
+      - AngularJS
+      - Docker
+      - CI/CD
+      - Azure
+      - AWS
+      - SQL Server
+      - IBM Watson
+      tags: frontend,backend,fullstack,leadership,quality
+    - period: 2019-2023
+      nav_year: '2019'
+      eyebrow: PLATFORM MODERNIZATION · ACCESSIBILITY
+      title: I learned to modernize without losing what already worked.
+      role: SENIOR FULL-STACK DEVELOPER / SENIOR SOFTWARE ENGINEER · CEROS
+      problem: A mature creative platform needed to evolve across its APIs, frontend,
+        accessibility, testing, infrastructure, and engineering practices.
+      story:
+      - At Ceros, modernization was not a single migration. I designed APIs, helped
+        move the frontend from Backbone to React, fixed accessibility issues, strengthened
+        automated testing, and improved the infrastructure and delivery systems around
+        the product.
+      - The work demanded more than replacing old technology. Every architectural
+        decision affected customers, product teams, and the engineers who would maintain
+        the platform after us.
+      learned: The best modernization respects the value already inside a product
+        while removing the constraints that prevent it from moving forward.
+      mindset: Leave the platform more capable than you found it.
+      tech:
+      - React
+      - TypeScript
+      - NestJS
+      - Docker
+      - Jenkins
+      - Terraform
+      - Cloudflare
+      - E2E Testing
+      tags: frontend,backend,fullstack,accessibility,leadership,quality
+    - period: 2023-2026
+      nav_year: '2023'
+      eyebrow: ZERO TO ONE · PRODUCT OWNERSHIP · AI
+      title: The specification was often an idea and a conversation.
+      role: SENIOR FULL-STACK DEVELOPER / AI ENGINEER · EARLY-STAGE PRODUCTS
+      problem: Early-stage companies needed to turn uncertain ideas into products
+        that people could use and the business could operate.
+      story:
+      - For almost three years, I helped small companies take ideas from paper to
+        MVP and from MVP to production. There was rarely a large team or a perfect
+        specification, so I moved between product discovery, interface decisions,
+        APIs, data, cloud infrastructure, delivery, and mentoring. At JDJ, I owned
+        web architecture across products, including SEO, accessibility, responsive
+        and mobile-first development, performance and Core Web Vitals.
+      - 'This was also where AI became central to my work, both as a product capability
+        and an engineering partner. I learned that connecting an application to a
+        model is the easy part. The real product lives in everything around it: context,
+        validation, state, human handoff, security, recovery, cost, and trust.'
+      learned: Early-stage engineering is the discipline of turning uncertainty into
+        something useful, testable, and real.
+      mindset: Do not wait for certainty. Build the system that creates it.
+      tech:
+      - TypeScript
+      - React
+      - Node.js
+      - GraphQL
+      - AWS
+      - ECS
+      - CDK
+      - RAG
+      - LLM Workflows
+      tags: ai,frontend,backend,fullstack,leadership,quality
+    - period: 2026-NOW
+      nav_year: '2026'
+      eyebrow: AI-NATIVE DELIVERY · ENGINEERING JUDGMENT
+      title: Software development changed. I changed with it.
+      role: SENIOR SOFTWARE ENGINEER / AI ENGINEER · G2i
+      problem: Fast-moving projects required complete features across unfamiliar codebases,
+        frequent context changes, and an uncompromising delivery pace.
+      story:
+      - At G2i, AI agents became part of my complete engineering workflow. I direct
+        them across full-stack workstreams by providing the context, architecture,
+        constraints, and acceptance criteria needed to produce useful results.
+      - Agents provide leverage, not accountability. I remain responsible for reviewing
+        the work, challenging assumptions, testing behavior, checking security and
+        performance, and deciding whether it is ready to ship. I was not watching
+        the next era of software development arrive. I was already working inside
+        it.
+      learned: AI can multiply implementation capacity. It cannot replace context,
+        taste, responsibility, or engineering judgment.
+      mindset: Use AI as leverage. Keep responsibility human.
+      tech:
+      - AI Agents
+      - TypeScript
+      - APIs
+      - Databases
+      - Playwright
+      - Vitest
+      - CI/CD
+      - Performance Engineering
+      tags: ai,frontend,backend,fullstack,quality
+  pt-br:
+    eyebrow_number: '02'
+    eyebrow_period: ANOS 1990 → HOJE · CONSTRUÍDO, NÃO HERDADO
+    title: |-
+      NÃO HERDEI
+      UM CAMINHO PARA A
+    emphasis: tecnologia. Eu construí o meu.
+    description: Nasci em uma favela de uma pequena cidade brasileira, sem um caminho
+      óbvio para a tecnologia. O que eu tinha era curiosidade, professores que perceberam
+      isso e a convicção de que aprender poderia mudar o rumo da minha vida.
+    navigation_label: Navegação pelos capítulos da jornada
+    timeline_label: Linha do tempo pessoal e profissional
+    image_alt: Uma estrada sinuosa nas montanhas ao amanhecer, atravessando a neblina
+      em direção ao horizonte.
+    image_legend: UMA ESTRADA · SEM ATALHOS
+    established: MOVIDO PELA CURIOSIDADE
+    chapter_label: CAP.
+    problem_label: 'O DESAFIO:'
+    learned_label: O QUE APRENDI
+    mindset_label: MENTALIDADE FORMADA
+    technology_label: TECNOLOGIAS
+    transition: O capítulo seguinte exigiu um sistema mais amplo.
+    work_link: VER O TRABALHO
+    image_alts:
+    - Um computador doméstico dos anos 1990 e anotações de programação manuscritas.
+    - Um laboratório doméstico de rede com cabos, switch e diagrama de sistema.
+    - Uma mesa de engenharia de plataforma de jogos com ferramentas de entrega e operações.
+    - Uma estação remota de arquitetura em nuvem com esboços de implantação.
+    - Uma bancada de acessibilidade e plataforma de produto com tokens de componentes.
+    - Esboços de produto inicial, um protótipo e ferramentas de planejamento de lançamento.
+    - Uma estação de engenharia nativa em IA com revisão humana final.
+    close:
+      eyebrow: O PRÓXIMO CAPÍTULO
+      title: A tecnologia continua mudando.
+      emphasis: O que ela tornou possível mudou tudo.
+      description: Comecei esta jornada acreditando que a tecnologia poderia transformar
+        minha vida. E transformou. O menino de uma favela em uma cidade pequena se
+        tornou um engenheiro cujo trabalho atravessou fronteiras. Viajei pelo Brasil
+        e pelo mundo, construí meu lar e minha família, tornei-me pai de uma criança
+        incrível e conquistei a possibilidade de apoiar meus pais e as pessoas que
+        amo. Essas conquistas não estão separadas da minha trajetória profissional.
+        Elas são a razão pela qual ela importa.
+    chapters:
+    - period: ANOS 1990-INÍCIO DOS 2000
+      nav_year: '1990'
+      eyebrow: ACESSO · CURIOSIDADE · AUTONOMIA
+      title: O primeiro sistema que precisei construir foi o meu próprio futuro.
+      role: ESTUDANTE / PROFESSOR / TECNÓLOGO AUTODIDATA
+      problem: O acesso à tecnologia era escasso, e não havia um caminho pronto esperando
+        por mim.
+      story:
+      - Meus professores perceberam minha dedicação e me ajudaram a entrar em programas
+        públicos de informática. Uma oportunidade levou a outra, até eu me ver aprendendo
+        BASIC e QBasic sem ainda perceber que havia começado a programar.
+      - 'Meu primeiro computador fora de uma instituição foi um XT antigo que meu
+        tio trouxe para casa. Joguei Carmen Sandiego, claro, mas também quis entender
+        o que acontecia antes do jogo aparecer: como a máquina iniciava, de onde vinham
+        seus limites e o que fazia o sistema funcionar.'
+      - Mais tarde, cursei Processamento de Dados, aprendi Clipper e comecei a criar
+        um sistema para o centro comunitário do meu bairro. Desmontei e remontei meu
+        primeiro computador, instalei Linux, recompilei o kernel para fazer um soft
+        modem funcionar e construí uma rede doméstica. Antes de ser pago para trabalhar
+        com tecnologia, eu já estava aprendendo, construindo, resolvendo problemas
+        e ensinando.
+      learned: Não é preciso ter condições perfeitas para começar. É preciso curiosidade,
+        persistência e coragem para ir além do que já se sabe.
+      mindset: Meu ponto de partida não determina até onde posso chegar.
+      tech:
+      - BASIC
+      - QBasic
+      - Clipper
+      - Linux
+      - Hardware
+      - Redes
+      tags: backend,infrastructure
+    - period: INÍCIO DA CARREIRA
+      nav_year: INÍCIO
+      eyebrow: INFRAESTRUTURA · OPERAÇÕES · PRIMEIRA OPORTUNIDADE
+      title: Conquistei a oportunidade antes de estar pronto para ela.
+      role: INFRAESTRUTURA E SUPORTE TÉCNICO · CONSOFT
+      problem: Minha primeira vaga em tecnologia exigia redes Windows e Windows NT.
+        Eu não conhecia nenhum dos dois.
+      story:
+      - Convenci um amigo a levar o computador até minha casa, peguei um switch emprestado
+        com outro e montei uma rede Windows para experimentar antes da entrevista.
+        Consegui a vaga. Então passei meu primeiro dia montando um ambiente Windows
+        NT e aprendendo sozinho como realizar o trabalho.
+      - O suporte à infraestrutura da Secretaria da Fazenda de São Paulo me deu uma
+        visão que muitos desenvolvedores só encontram mais tarde. Trabalhei com redes,
+        roteamento, DNS, servidores web e de e-mail, bancos de dados, sistemas operacionais
+        e produção. Também criei uma ferramenta em PHP e MySQL para acompanhar processos.
+        A infraestrutura me deu a base. O software mostrou quanto mais eu poderia
+        criar sobre ela.
+      learned: Aplicações não existem isoladamente. Atrás de cada linha de código
+        há um sistema operacional, uma rede, um banco de dados, uma fronteira de segurança
+        e alguém dependendo de tudo isso.
+      mindset: Entender o sistema inteiro, principalmente as partes que outros ignoram.
+      tech:
+      - TCP/IP
+      - DNS
+      - Linux
+      - Windows Server
+      - Active Directory
+      - Solaris
+      - PHP
+      - MySQL
+      tags: infrastructure,backend
+    - period: 2008-2016
+      nav_year: '2008'
+      eyebrow: DESENVOLVIMENTO · ESCALA · LIDERANÇA
+      title: Entrei como desenvolvedor. Cresci até assumir o todo.
+      role: DESENVOLVEDOR PHP → DESENVOLVEDOR .NET → DESENVOLVEDOR LÍDER · LEVEL UP
+        GAMES
+      problem: Uma das maiores publicadoras de jogos online do Brasil precisava atender
+        jogadores, pagamentos, suporte, comércio eletrônico e grandes downloads sob
+        demanda intensa.
+      story:
+      - Minha experiência em infraestrutura mudou a forma como eu abordava software.
+        Quando os servidores sofriam com o tráfego, eu acompanhava o problema pela
+        rede, servidor web, cache, banco de dados e implantação. Criei o CMS que deu
+        aos editores acesso ao conteúdo do site, trabalhei com o marketing para lançar
+        campanhas e entreguei um dos primeiros sistemas de veiculação de banners para
+        os sites de jogos. Como responsável pela arquitetura web, cuidei de SEO, acessibilidade,
+        desenvolvimento responsivo e mobile-first e medição de desempenho com Google
+        Analytics, Tag Manager, PageSpeed Insights e Core Web Vitals. Comecei orientando
+        um desenvolvedor júnior, migrei para o time .NET mais próximo do núcleo do
+        negócio e depois liderei uma equipe de seis pessoas.
+      - Pouco depois de chegar, identifiquei vulnerabilidades e propus correções.
+        Eu estava tecnicamente certo, mas ainda não sabia transformar conhecimento
+        em ação organizacional. Quando a empresa sofreu um ataque, participei da resposta
+        ao incidente. Descobrir um risco é apenas o começo. Um líder precisa comunicá-lo
+        de uma forma que torne a ação possível.
+      learned: Liderança em engenharia é ajudar as pessoas a entender o problema,
+        tomar decisões melhores e avançar juntas quando há muito em jogo.
+      mindset: Assumir o resultado, não apenas a implementação.
+      tech:
+      - PHP
+      - ".NET"
+      - C#
+      - AngularJS
+      - Yii
+      - Apache
+      - Nginx
+      - Varnish
+      - Jenkins
+      tags: fullstack,backend,leadership,quality
+    - period: 2016-2019
+      nav_year: '2016'
+      eyebrow: ENTREGA GLOBAL · DEVOPS · ARQUITETURA
+      title: Meu trabalho atravessou fronteiras antes de mim.
+      role: DESENVOLVEDOR FRONTEND / ENGENHEIRO DEVOPS / ARQUITETO DE SOFTWARE · CROSSOVER
+      problem: Equipes globais precisavam modernizar sistemas corporativos longevos
+        sem interromper as pessoas que já dependiam deles.
+      story:
+      - A Crossover foi minha primeira experiência trabalhando para uma empresa dos
+        Estados Unidos. Atuei em frontend, DevOps, infraestrutura em nuvem e arquitetura,
+        aprofundando minha experiência com Docker, Azure, AWS, CI/CD, Terraform e
+        modernização corporativa.
+      - A função mudou minha forma de pensar sobre arquitetura. Uma boa ideia não
+        bastava. Eu precisava tornar o raciocínio visível, testar hipóteses, construir
+        provas de conceito e oferecer evidências para equipes distribuídas avançarem.
+      learned: Arquitetura não é autoridade. É transformar ambiguidade em decisões
+        que uma equipe consegue entender, testar e executar.
+      mindset: Tornar a direção clara o bastante para que outros construam sobre ela.
+      tech:
+      - AngularJS
+      - Docker
+      - CI/CD
+      - Azure
+      - AWS
+      - SQL Server
+      - IBM Watson
+      tags: frontend,backend,fullstack,leadership,quality
+    - period: 2019-2023
+      nav_year: '2019'
+      eyebrow: MODERNIZAÇÃO DE PLATAFORMA · ACESSIBILIDADE
+      title: Aprendi a modernizar sem perder o que já funcionava.
+      role: DESENVOLVEDOR FULL-STACK SÊNIOR / ENGENHEIRO DE SOFTWARE SÊNIOR · CEROS
+      problem: Uma plataforma criativa madura precisava evoluir em APIs, frontend,
+        acessibilidade, testes, infraestrutura e práticas de engenharia.
+      story:
+      - Na Ceros, modernização não foi uma única migração. Projetei APIs, ajudei a
+        migrar o frontend de Backbone para React, corrigi problemas de acessibilidade,
+        fortalecei testes automatizados e melhorei os sistemas de infraestrutura e
+        entrega ao redor do produto.
+      - O trabalho exigiu mais que substituir tecnologia antiga. Cada decisão arquitetural
+        afetava clientes, equipes de produto e os engenheiros que manteriam a plataforma
+        depois de nós.
+      learned: A melhor modernização respeita o valor que já existe no produto enquanto
+        remove as limitações que o impedem de avançar.
+      mindset: Deixar a plataforma mais capaz do que quando a encontrei.
+      tech:
+      - React
+      - TypeScript
+      - NestJS
+      - Docker
+      - Jenkins
+      - Terraform
+      - Cloudflare
+      - Testes E2E
+      tags: frontend,backend,fullstack,accessibility,leadership,quality
+    - period: 2023-2026
+      nav_year: '2023'
+      eyebrow: DO ZERO AO PRODUTO · RESPONSABILIDADE · IA
+      title: A especificação muitas vezes era uma ideia e uma conversa.
+      role: DESENVOLVEDOR FULL-STACK SÊNIOR / ENGENHEIRO DE IA · PRODUTOS EM ESTÁGIO
+        INICIAL
+      problem: Empresas em estágio inicial precisavam transformar ideias incertas
+        em produtos que pessoas pudessem usar e o negócio operar.
+      story:
+      - Por quase três anos, ajudei pequenas empresas a levar ideias do papel ao MVP
+        e do MVP à produção. Raramente havia uma equipe grande ou especificação perfeita,
+        então transitei entre produto, interface, APIs, dados, nuvem, entrega e mentoria.
+        Na JDJ, fui responsável pela arquitetura web em diferentes produtos, incluindo
+        SEO, acessibilidade, desenvolvimento responsivo e mobile-first, desempenho
+        e Core Web Vitals.
+      - 'Foi também quando a IA se tornou central no meu trabalho, como capacidade
+        do produto e parceira de engenharia. Aprendi que conectar uma aplicação a
+        um modelo é a parte fácil. O produto real está ao redor dele: contexto, validação,
+        estado, transferência humana, segurança, recuperação, custo e confiança.'
+      learned: Engenharia em estágio inicial é transformar incerteza em algo útil,
+        testável e real.
+      mindset: Não esperar pela certeza. Construir o sistema que a produz.
+      tech:
+      - TypeScript
+      - React
+      - Node.js
+      - GraphQL
+      - AWS
+      - ECS
+      - CDK
+      - RAG
+      - Fluxos com LLM
+      tags: ai,frontend,backend,fullstack,leadership,quality
+    - period: 2026-HOJE
+      nav_year: '2026'
+      eyebrow: ENTREGA NATIVA EM IA · JULGAMENTO DE ENGENHARIA
+      title: O desenvolvimento de software mudou. Eu mudei com ele.
+      role: ENGENHEIRO DE SOFTWARE SÊNIOR / ENGENHEIRO DE IA · G2i
+      problem: Projetos acelerados exigiam funcionalidades completas em bases desconhecidas,
+        mudanças frequentes de contexto e um ritmo de entrega inflexível.
+      story:
+      - Na G2i, agentes de IA passaram a integrar meu fluxo completo de engenharia.
+        Eu os direciono em frentes full-stack, oferecendo contexto, arquitetura, restrições
+        e critérios de aceitação para produzir resultados úteis.
+      - Os agentes oferecem alavancagem, não responsabilidade. Continuo responsável
+        por revisar o trabalho, questionar hipóteses, testar o comportamento, verificar
+        segurança e desempenho e decidir se está pronto para entrega. Eu não estava
+        assistindo à chegada da próxima era do software. Já estava trabalhando dentro
+        dela.
+      learned: A IA pode multiplicar a capacidade de implementação. Ela não substitui
+        contexto, critério, responsabilidade ou julgamento de engenharia.
+      mindset: Usar IA como alavanca. Manter humana a responsabilidade.
+      tech:
+      - Agentes de IA
+      - TypeScript
+      - APIs
+      - Bancos de dados
+      - Playwright
+      - Vitest
+      - CI/CD
+      - Engenharia de desempenho
+      tags: ai,frontend,backend,fullstack,quality
+  es:
+    eyebrow_number: '02'
+    eyebrow_period: AÑOS 1990 → HOY · CONSTRUIDO, NO HEREDADO
+    title: |-
+      NO HEREDÉ
+      UN CAMINO HACIA LA
+    emphasis: tecnología. Construí el mío.
+    description: Nací en una favela de una pequeña ciudad brasileña, sin un camino
+      evidente hacia la tecnología. Lo que tenía era curiosidad, docentes que la reconocieron
+      y la convicción de que aprender podía cambiar el rumbo de mi vida.
+    navigation_label: Navegación por los capítulos del recorrido
+    timeline_label: Línea de tiempo personal y profesional
+    image_alt: Una carretera sinuosa en las montañas al amanecer, atravesando la niebla
+      hacia el horizonte.
+    image_legend: UN CAMINO · SIN ATAJOS
+    established: IMPULSADO POR LA CURIOSIDAD
+    chapter_label: CAP.
+    problem_label: 'EL DESAFÍO:'
+    learned_label: LO QUE APRENDÍ
+    mindset_label: MENTALIDAD FORJADA
+    technology_label: TECNOLOGÍAS
+    transition: El capítulo siguiente exigió un sistema más amplio.
+    work_link: VER EL TRABAJO
+    image_alts:
+    - Un ordenador doméstico de los años 1990 y notas de programación manuscritas.
+    - Un laboratorio doméstico de red con cables, switch y diagrama de sistema.
+    - Un escritorio de ingeniería de plataforma de juegos con herramientas de entrega
+      y operaciones.
+    - Una estación remota de arquitectura en la nube con bocetos de despliegue.
+    - Un banco de accesibilidad y plataforma de producto con tokens de componentes.
+    - Bocetos de producto inicial, un prototipo y herramientas de planificación de
+      lanzamiento.
+    - Una estación de ingeniería nativa de IA con revisión humana final.
+    close:
+      eyebrow: EL PRÓXIMO CAPÍTULO
+      title: La tecnología sigue cambiando.
+      emphasis: Lo que hizo posible lo cambió todo.
+      description: Comencé este recorrido creyendo que la tecnología podía transformar
+        mi vida. Y lo hizo. El niño de una favela en una ciudad pequeña se convirtió
+        en un ingeniero cuyo trabajo cruzó fronteras. Viajé por Brasil y por el mundo,
+        construí un hogar y una familia, me convertí en padre de un niño increíble
+        y conquisté la posibilidad de apoyar a mis padres y a las personas que amo.
+        Esos logros no están separados de mi trayectoria profesional. Son la razón
+        por la que importa.
+    chapters:
+    - period: AÑOS 1990-INICIOS DE 2000
+      nav_year: '1990'
+      eyebrow: ACCESO · CURIOSIDAD · AUTONOMÍA
+      title: El primer sistema que tuve que construir fue mi propio futuro.
+      role: ESTUDIANTE / DOCENTE / TECNÓLOGO AUTODIDACTA
+      problem: El acceso a la tecnología era escaso y no había un camino preparado
+        para mí.
+      story:
+      - Mis docentes reconocieron mi dedicación y me ayudaron a entrar en programas
+        públicos de informática. Una oportunidad llevó a otra, hasta que me encontré
+        aprendiendo BASIC y QBasic sin saber todavía que había comenzado a programar.
+      - 'Mi primer ordenador fuera de una institución fue un viejo XT que mi tío llevó
+        a casa. Jugué Carmen Sandiego, por supuesto, pero también quise entender lo
+        que ocurría antes del juego: cómo arrancaba la máquina, de dónde venían sus
+        límites y qué hacía funcionar el sistema.'
+      - Más tarde, estudié Procesamiento de Datos, aprendí Clipper y empecé a crear
+        un sistema para el centro comunitario de mi barrio. Desmonté y volví a montar
+        mi primer ordenador, instalé Linux, recompilé el kernel para hacer funcionar
+        un soft modem y construí una red doméstica. Antes de recibir un salario por
+        trabajar con tecnología, ya estaba aprendiendo, construyendo, resolviendo
+        problemas y enseñando.
+      learned: No hacen falta condiciones perfectas para empezar. Hacen falta curiosidad,
+        constancia y el valor de ir más allá de lo que ya se sabe.
+      mindset: Mi punto de partida no determina hasta dónde puedo llegar.
+      tech:
+      - BASIC
+      - QBasic
+      - Clipper
+      - Linux
+      - Hardware
+      - Redes
+      tags: backend,infrastructure
+    - period: INICIO DE LA CARRERA
+      nav_year: INICIO
+      eyebrow: INFRAESTRUCTURA · OPERACIONES · PRIMERA OPORTUNIDAD
+      title: Me gané la oportunidad antes de estar preparado para ella.
+      role: INFRAESTRUCTURA Y SOPORTE TÉCNICO · CONSOFT
+      problem: Mi primer puesto en tecnología exigía redes Windows y Windows NT. No
+        conocía ninguno de los dos.
+      story:
+      - Convencí a un amigo para llevar su ordenador a mi casa, pedí prestado un switch
+        a otro y monté una red Windows para experimentar antes de la entrevista. Conseguí
+        el puesto. Después pasé mi primer día preparando un entorno Windows NT y aprendiendo
+        por mi cuenta cómo hacer el trabajo.
+      - El soporte a la infraestructura de la Secretaría de Hacienda de São Paulo
+        me dio una perspectiva que muchos desarrolladores descubren más tarde. Trabajé
+        con redes, enrutamiento, DNS, servidores web y de correo, bases de datos,
+        sistemas operativos y producción. También desarrollé una herramienta en PHP
+        y MySQL para seguir procesos. La infraestructura me dio la base. El software
+        me mostró cuánto más podía crear sobre ella.
+      learned: Las aplicaciones no existen aisladas. Detrás de cada línea de código
+        hay un sistema operativo, una red, una base de datos, un límite de seguridad
+        y alguien que depende de todo ello.
+      mindset: Entender todo el sistema, especialmente las partes que otros pasan
+        por alto.
+      tech:
+      - TCP/IP
+      - DNS
+      - Linux
+      - Windows Server
+      - Active Directory
+      - Solaris
+      - PHP
+      - MySQL
+      tags: infrastructure,backend
+    - period: 2008-2016
+      nav_year: '2008'
+      eyebrow: DESARROLLO · ESCALA · LIDERAZGO
+      title: Entré como desarrollador. Crecí hasta asumir el conjunto.
+      role: DESARROLLADOR PHP → DESARROLLADOR .NET → DESARROLLADOR LÍDER · LEVEL UP
+        GAMES
+      problem: Una de las mayores editoras de juegos online de Brasil necesitaba atender
+        jugadores, pagos, soporte, comercio electrónico y grandes descargas bajo una
+        demanda intensa.
+      story:
+      - Mi experiencia en infraestructura cambió mi forma de abordar el software.
+        Cuando los servidores sufrían bajo el tráfico, podía seguir el problema por
+        la red, el servidor web, la caché, la base de datos y el despliegue. Construí
+        el CMS que dio a los editores acceso al contenido del sitio, trabajé con marketing
+        para lanzar campañas y entregué uno de los primeros sistemas de publicación
+        de banners para los sitios de juegos. Como responsable de la arquitectura
+        web, llevé SEO, accesibilidad, desarrollo adaptable y mobile-first, y medición
+        de rendimiento con Google Analytics, Tag Manager, PageSpeed Insights y Core
+        Web Vitals. Empecé orientando a un desarrollador júnior, pasé al equipo .NET
+        más cerca del núcleo del negocio y terminé liderando a seis personas.
+      - Poco después de llegar, identifiqué vulnerabilidades y propuse mitigaciones.
+        Tenía razón técnicamente, pero aún no sabía convertir conocimiento en acción
+        organizativa. Cuando la empresa sufrió un ataque, participé en la respuesta
+        al incidente. Descubrir un riesgo es solo el comienzo. Un líder debe comunicarlo
+        de una forma que haga posible actuar.
+      learned: El liderazgo en ingeniería ayuda a las personas a entender el problema,
+        tomar mejores decisiones y avanzar juntas cuando hay mucho en juego.
+      mindset: Asumir el resultado, no solo la implementación.
+      tech:
+      - PHP
+      - ".NET"
+      - C#
+      - AngularJS
+      - Yii
+      - Apache
+      - Nginx
+      - Varnish
+      - Jenkins
+      tags: fullstack,backend,leadership,quality
+    - period: 2016-2019
+      nav_year: '2016'
+      eyebrow: ENTREGA GLOBAL · DEVOPS · ARQUITECTURA
+      title: Mi trabajo cruzó fronteras antes que yo.
+      role: DESARROLLADOR FRONTEND / INGENIERO DEVOPS / ARQUITECTO DE SOFTWARE · CROSSOVER
+      problem: Los equipos globales necesitaban modernizar sistemas empresariales
+        longevos sin interrumpir a las personas que dependían de ellos.
+      story:
+      - Crossover fue mi primera experiencia trabajando para una empresa de Estados
+        Unidos. Trabajé en frontend, DevOps, infraestructura en la nube y arquitectura,
+        profundizando mi experiencia con Docker, Azure, AWS, CI/CD, Terraform y modernización
+        empresarial.
+      - El puesto cambió mi forma de pensar sobre la arquitectura. Una buena idea
+        no bastaba. Tenía que hacer visible el razonamiento, probar hipótesis, construir
+        pruebas de concepto y ofrecer evidencia para que equipos distribuidos avanzaran.
+      learned: La arquitectura no es autoridad. Es convertir la ambigüedad en decisiones
+        que un equipo puede entender, probar y ejecutar.
+      mindset: Hacer la dirección lo bastante clara para que otros construyan sobre
+        ella.
+      tech:
+      - AngularJS
+      - Docker
+      - CI/CD
+      - Azure
+      - AWS
+      - SQL Server
+      - IBM Watson
+      tags: frontend,backend,fullstack,leadership,quality
+    - period: 2019-2023
+      nav_year: '2019'
+      eyebrow: MODERNIZACIÓN DE PLATAFORMA · ACCESIBILIDAD
+      title: Aprendí a modernizar sin perder lo que ya funcionaba.
+      role: DESARROLLADOR FULL-STACK SÉNIOR / INGENIERO DE SOFTWARE SÉNIOR · CEROS
+      problem: Una plataforma creativa madura necesitaba evolucionar en API, frontend,
+        accesibilidad, pruebas, infraestructura y prácticas de ingeniería.
+      story:
+      - En Ceros, modernizar no fue una única migración. Diseñé API, ayudé a migrar
+        el frontend de Backbone a React, corregí problemas de accesibilidad, reforcé
+        las pruebas automatizadas y mejoré los sistemas de infraestructura y entrega
+        alrededor del producto.
+      - El trabajo exigió más que sustituir tecnología antigua. Cada decisión de arquitectura
+        afectaba a clientes, equipos de producto y los ingenieros que mantendrían
+        la plataforma después de nosotros.
+      learned: La mejor modernización respeta el valor existente mientras elimina
+        las limitaciones que impiden que el producto avance.
+      mindset: Dejar la plataforma con más capacidad que cuando la encontré.
+      tech:
+      - React
+      - TypeScript
+      - NestJS
+      - Docker
+      - Jenkins
+      - Terraform
+      - Cloudflare
+      - Pruebas E2E
+      tags: frontend,backend,fullstack,accessibility,leadership,quality
+    - period: 2023-2026
+      nav_year: '2023'
+      eyebrow: DE CERO A PRODUCTO · RESPONSABILIDAD · IA
+      title: La especificación muchas veces era una idea y una conversación.
+      role: DESARROLLADOR FULL-STACK SÉNIOR / INGENIERO DE IA · PRODUCTOS EN ETAPA
+        INICIAL
+      problem: Las empresas en etapa inicial necesitaban convertir ideas inciertas
+        en productos que las personas pudieran usar y el negocio operar.
+      story:
+      - Durante casi tres años, ayudé a pequeñas empresas a llevar ideas del papel
+        al MVP y del MVP a producción. Rara vez había un equipo grande o una especificación
+        perfecta, así que me moví entre producto, interfaz, API, datos, nube, entrega
+        y mentoría. En JDJ, fui responsable de la arquitectura web de distintos productos,
+        incluido SEO, accesibilidad, desarrollo adaptable y mobile-first, rendimiento
+        y Core Web Vitals.
+      - 'También fue entonces cuando la IA se volvió central en mi trabajo, como capacidad
+        de producto y compañera de ingeniería. Aprendí que conectar una aplicación
+        a un modelo es la parte fácil. El producto real vive a su alrededor: contexto,
+        validación, estado, transferencia humana, seguridad, recuperación, costo y
+        confianza.'
+      learned: La ingeniería en etapa inicial convierte la incertidumbre en algo útil,
+        comprobable y real.
+      mindset: No esperar la certeza. Construir el sistema que la produce.
+      tech:
+      - TypeScript
+      - React
+      - Node.js
+      - GraphQL
+      - AWS
+      - ECS
+      - CDK
+      - RAG
+      - Flujos con LLM
+      tags: ai,frontend,backend,fullstack,leadership,quality
+    - period: 2026-HOY
+      nav_year: '2026'
+      eyebrow: ENTREGA NATIVA CON IA · CRITERIO DE INGENIERÍA
+      title: El desarrollo de software cambió. Yo cambié con él.
+      role: INGENIERO DE SOFTWARE SÉNIOR / INGENIERO DE IA · G2i
+      problem: Proyectos acelerados exigían funcionalidades completas en bases desconocidas,
+        cambios frecuentes de contexto y un ritmo de entrega inflexible.
+      story:
+      - En G2i, los agentes de IA pasaron a formar parte de mi flujo completo de ingeniería.
+        Los dirijo en frentes full-stack, proporcionando contexto, arquitectura, restricciones
+        y criterios de aceptación para producir resultados útiles.
+      - Los agentes ofrecen capacidad, no responsabilidad. Sigo encargado de revisar
+        el trabajo, cuestionar supuestos, probar el comportamiento, verificar seguridad
+        y rendimiento y decidir si está listo para entregar. No estaba observando
+        la llegada de la próxima era del software. Ya estaba trabajando dentro de
+        ella.
+      learned: La IA puede multiplicar la capacidad de implementación. No puede sustituir
+        el contexto, el criterio, la responsabilidad ni el juicio de ingeniería.
+      mindset: Usar la IA como palanca. Mantener humana la responsabilidad.
+      tech:
+      - Agentes de IA
+      - TypeScript
+      - API
+      - Bases de datos
+      - Playwright
+      - Vitest
+      - CI/CD
+      - Ingeniería de rendimiento
+      tags: ai,frontend,backend,fullstack,quality
+engineering:
+  en:
+    hero:
+      chapter: 03 · ENGINEERING · HOW I WORK
+      title: I MAKE COMPLEXITY
+      emphasis: shippable.
+      description: My job is not just to produce code. It is to turn uncertain product
+        needs into systems a team can understand, verify, operate, and keep improving.
+      primary: SEE THE EVIDENCE
+      secondary: START A CONVERSATION
+      legend_primary: SYSTEMS THINKING
+      legend_secondary: PRODUCTION PRACTICE
+      image_alt: Layered engineering blueprints on a drafting table connect product
+        interfaces, APIs, data, cloud infrastructure, AI workflows, and verification
+        along one amber path to production.
+    model:
+      eyebrow: THE OPERATING MODEL
+      title: Context in.
+      emphasis: Reliable software out.
+      description: Product intent, constraints, existing systems, and operational
+        risk pass through the same loop before they become software. The process is
+        iterative; accountability stays continuous.
+      note: Judgment is not a checkpoint at the end. It shapes every boundary, trade-off,
+        and release decision.
+      figure_label: FIG. 01 · THE DELIVERY SYSTEM
+      figure_axis: CONTEXT · JUDGMENT · PRODUCTION
+      figure_caption: 'Engineering judgment is the hinge: raw inputs become a release
+        a team can understand, verify, and operate.'
+      figure_alt: An engineering workspace with architecture diagrams, a notebook,
+        laptop, and measurement tools representing the path from product context to
+        reliable production software.
+      steps:
+      - number: '01'
+        title: Frame
+        description: User, outcome, constraints, existing system, and smallest useful
+          release.
+      - number: '02'
+        title: Build
+        description: Thin vertical slices across interface, API, data, and infrastructure.
+      - number: '03'
+        title: Verify
+        description: Review, tests, exploratory checks, benchmarks, and CI as evidence.
+      - number: '04'
+        title: Operate
+        description: Production signals, incidents, recovery, and learning for the
+          next decision.
+    principles:
+      eyebrow: ENGINEERING PRINCIPLES
+      title: Judgment before
+      emphasis: machinery.
+      description: These are working rules earned across high-traffic platforms, enterprise
+        SaaS, cloud migrations, AI products, and unfamiliar codebases under delivery
+        pressure.
+      link: EXPLORE THE WORK
+      item_label: PRINCIPLE
+      featured_label: FEATURED
+      items:
+      - number: '01'
+        title: Own the outcome end to end
+        tag: fullstack
+        description: A feature is not finished at the pull request. I follow the work
+          across product intent, architecture, delivery, release, and production behavior.
+      - number: '02'
+        title: Constraints come before implementation
+        tag: backend
+        description: Security, data shape, failure modes, cost, and maintainability
+          define the solution space. Naming them early prevents expensive certainty
+          later.
+      - number: '03'
+        title: Reliability is part of the workflow
+        tag: quality
+        description: Tests, observability, recovery paths, and release validation
+          are design inputs, not a hardening phase after the product is built.
+      - number: '04'
+        title: Make the system legible
+        tag: leadership
+        description: Clear boundaries, documented decisions, useful conventions, and
+          focused reviews let the next engineer move without guessing.
+      - number: '05'
+        title: Measure before optimizing
+        tag: performance
+        description: Benchmarks, production signals, and regression tests separate
+          real bottlenecks from compelling stories about them.
+      - number: '06'
+        title: AI accelerates; engineers remain accountable
+        tag: ai
+        description: Agents can widen implementation capacity. Architecture, verification,
+          security, correctness, and the final release decision remain human responsibilities.
+    ai:
+      eyebrow: AI-ACCELERATED PRODUCT DELIVERY
+      title: AI agents accelerate delivery.
+      emphasis: I own the outcome.
+      description: I orchestrate coding agents as parallel engineering workstreams
+        to move complete features, and sometimes full products, from ambiguity to
+        production faster. I frame the problem, set the architecture and constraints,
+        integrate and verify the work, and own the final quality and production outcome.
+      figure_label: FIG. 02 · AGENT-ACCELERATED DELIVERY
+      figure_summary: FRAME · PARALLELIZE · INTEGRATE · SHIP
+      image_alt: Four AI-powered robotic workstations prepare components in parallel
+        while an engineer assembles them into one finished product.
+      phases:
+      - number: '01'
+        title: Frame
+        description: turn ambiguity into outcomes and constraints
+      - number: '02'
+        title: Parallelize
+        description: run scoped AI-agent workstreams concurrently
+      - number: '03'
+        title: Integrate
+        description: review, test, challenge, and reconcile the work
+      - number: '04'
+        title: Ship
+        description: own the release and production outcome
+      delegated_title: HOW AI AGENTS ACCELERATE
+      delegated:
+      - Codebase exploration and implementation options
+      - Focused vertical slices from explicit acceptance criteria
+      - Test scaffolding, migrations, and repeatable changes
+      - Documentation, review preparation, and regression analysis
+      owned_title: WHAT I OWN END TO END
+      owned:
+      - Product framing, architecture, and technical trade-offs
+      - Security, data correctness, accessibility, and failure modes
+      - Integration, evaluation, testing, and observability
+      - Performance, release readiness, and production outcomes
+      note: AI agents expand execution capacity. I own the decisions, quality, and
+        outcome.
+      link: VIEW AI-ACCELERATED WORK
+    proof:
+      eyebrow: THE PRACTICE IN PRODUCTION
+      title: The principles
+      emphasis: leave evidence.
+      description: 'Different systems, same discipline: understand the real constraint,
+        choose a deliberate boundary, verify the result, and carry it through production.'
+      supporting: The project changes; the operating standard does not. Each example
+        connects an engineering decision to an outcome under real constraints.
+      note_label: FIELD NOTE
+      note_watermark: EVIDENCE
+      note_start: "“Shipping is the claim."
+      note_emphasis: Production evidence
+      note_end: is the proof.”
+      items:
+      - project: G2i
+        label: AI TRAINING ENVIRONMENTS
+        result: Scoped agent delegation with personal ownership of review, security,
+          testing, performance, and final delivery.
+        tag: ai
+      - project: Wolf Pro Link
+        label: CLOUD MODERNIZATION
+        result: 60% fewer runtime errors and 3× concurrent users without increasing
+          AWS cost.
+        tag: aws
+      - project: Aiah
+        label: RESILIENT AI CUSTOMER SERVICE
+        result: Guarded LLM responses, human handoff, asynchronous workflows, and
+          recovery across provider outages.
+        tag: nodejs
+      - project: Ceros
+        label: ENTERPRISE PLATFORM
+        result: API and React modernization, accessibility, testing standards, infrastructure,
+          and scalable collaboration.
+        tag: accessibility
+      primary: EXPLORE ALL WORK
+    close:
+      eyebrow: END OF CHAPTER THREE
+      title: Bring me the problem
+      emphasis: behind the ticket.
+      description: If your team needs an engineer who can hold the product, system,
+        and delivery path in the same frame, let’s talk.
+      primary: START A CONVERSATION
+      secondary: WALK THE JOURNEY
+  pt-br:
+    hero:
+      chapter: 03 · ENGENHARIA · COMO TRABALHO
+      title: FAÇO O COMPLEXO
+      emphasis: chegar à produção.
+      description: Meu trabalho não é apenas produzir código. É transformar necessidades
+        incertas de produto em sistemas que um time consegue entender, verificar,
+        operar e continuar melhorando.
+      primary: VER AS EVIDÊNCIAS
+      secondary: INICIAR CONVERSA
+      legend_primary: PENSAMENTO SISTÊMICO
+      legend_secondary: PRÁTICA EM PRODUÇÃO
+      image_alt: Projetos de engenharia em camadas sobre uma mesa conectam interfaces,
+        APIs, dados, nuvem, fluxos de IA e verificação por um único caminho âmbar
+        até a produção.
+    model:
+      eyebrow: O MODELO DE TRABALHO
+      title: Contexto entra.
+      emphasis: Software confiável sai.
+      description: Intenção de produto, restrições, sistemas existentes e risco operacional
+        passam pelo mesmo ciclo antes de virarem software. O processo é iterativo;
+        a responsabilidade é contínua.
+      note: Critério não é uma checagem no final. Ele orienta cada limite, escolha
+        e decisão de entrega.
+      figure_label: FIG. 01 · O SISTEMA DE ENTREGA
+      figure_axis: CONTEXTO · CRITÉRIO · PRODUÇÃO
+      figure_caption: 'O critério de engenharia é o eixo: insumos brutos viram uma
+        entrega que o time consegue entender, verificar e operar.'
+      figure_alt: Um espaço de trabalho de engenharia com diagramas de arquitetura,
+        caderno, laptop e instrumentos de medição representando o caminho do contexto
+        de produto até software confiável em produção.
+      steps:
+      - number: '01'
+        title: Enquadrar
+        description: Usuário, resultado, restrições, sistema existente e menor entrega
+          útil.
+      - number: '02'
+        title: Construir
+        description: Fatias verticais entre interface, API, dados e infraestrutura.
+      - number: '03'
+        title: Verificar
+        description: Revisão, testes, validação exploratória, benchmarks e CI como
+          evidência.
+      - number: '04'
+        title: Operar
+        description: Sinais de produção, incidentes, recuperação e aprendizado para
+          a próxima decisão.
+    principles:
+      eyebrow: PRINCÍPIOS DE ENGENHARIA
+      title: Critério antes da
+      emphasis: maquinaria.
+      description: Regras de trabalho aprendidas em plataformas de alto tráfego, SaaS
+        corporativo, migrações para nuvem, produtos de IA e bases desconhecidas sob
+        pressão de entrega.
+      link: EXPLORAR O TRABALHO
+      item_label: PRINCÍPIO
+      featured_label: DESTAQUE
+      items:
+      - number: '01'
+        title: Assumir o resultado de ponta a ponta
+        tag: fullstack
+        description: Uma funcionalidade não termina no pull request. Acompanho intenção,
+          arquitetura, entrega, lançamento e comportamento em produção.
+      - number: '02'
+        title: Restrições vêm antes da implementação
+        tag: backend
+        description: Segurança, formato dos dados, falhas, custo e manutenção definem
+          o espaço da solução. Nomeá-los cedo evita certezas caras depois.
+      - number: '03'
+        title: Confiabilidade faz parte do fluxo
+        tag: quality
+        description: Testes, observabilidade, recuperação e validação de lançamento
+          são entradas do projeto, não uma fase de endurecimento no final.
+      - number: '04'
+        title: Tornar o sistema compreensível
+        tag: leadership
+        description: Limites claros, decisões registradas, convenções úteis e revisões
+          focadas permitem que a próxima pessoa avance sem adivinhar.
+      - number: '05'
+        title: Medir antes de otimizar
+        tag: performance
+        description: Benchmarks, sinais de produção e testes de regressão separam
+          gargalos reais de histórias convincentes sobre eles.
+      - number: '06'
+        title: IA acelera; engenheiros respondem
+        tag: ai
+        description: Agentes ampliam a capacidade de implementação. Arquitetura, verificação,
+          segurança, precisão e a decisão final de entrega continuam humanas.
+    ai:
+      eyebrow: ENTREGA DE PRODUTO ACELERADA POR IA
+      title: Agentes de IA aceleram a entrega.
+      emphasis: Eu assumo o resultado.
+      description: Orquestro agentes de programação como frentes paralelas de engenharia
+        para levar funcionalidades completas, e às vezes produtos inteiros, da ambiguidade
+        à produção com mais velocidade. Enquadro o problema, defino arquitetura e
+        restrições, integro e verifico o trabalho e assumo a qualidade final e o resultado
+        em produção.
+      figure_label: FIG. 02 · ENTREGA ACELERADA POR AGENTES
+      figure_summary: ENQUADRAR · PARALELIZAR · INTEGRAR · ENTREGAR
+      image_alt: Quatro estações robóticas com IA preparam componentes em paralelo
+        enquanto uma pessoa engenheira os integra em um único produto final.
+      phases:
+      - number: '01'
+        title: Enquadrar
+        description: transformar ambiguidade em resultados e restrições
+      - number: '02'
+        title: Paralelizar
+        description: executar frentes delimitadas de agentes de IA simultaneamente
+      - number: '03'
+        title: Integrar
+        description: revisar, testar, questionar e conciliar o trabalho
+      - number: '04'
+        title: Entregar
+        description: assumir a entrega e o resultado em produção
+      delegated_title: COMO AGENTES DE IA ACELERAM
+      delegated:
+      - Exploração da base e opções de implementação
+      - Fatias verticais focadas a partir de critérios de aceite explícitos
+      - Estrutura de testes, migrações e mudanças repetíveis
+      - Documentação, preparação para revisão e análise de regressões
+      owned_title: O QUE ASSUMO DE PONTA A PONTA
+      owned:
+      - Definição do produto, arquitetura e decisões técnicas
+      - Segurança, precisão dos dados, acessibilidade e modos de falha
+      - Integração, avaliação, testes e observabilidade
+      - Performance, prontidão da entrega e resultados em produção
+      note: Agentes de IA ampliam a capacidade de execução. Eu assumo as decisões,
+        a qualidade e o resultado.
+      link: VER TRABALHOS ACELERADOS POR IA
+    proof:
+      eyebrow: A PRÁTICA EM PRODUÇÃO
+      title: Os princípios
+      emphasis: deixam evidências.
+      description: 'Sistemas diferentes, mesma disciplina: entender a restrição real,
+        escolher um limite deliberado, verificar o resultado e conduzi-lo em produção.'
+      supporting: O projeto muda; o padrão de trabalho não. Cada exemplo conecta uma
+        decisão de engenharia a um resultado sob restrições reais.
+      note_label: NOTA DE CAMPO
+      note_watermark: EVIDÊNCIA
+      note_start: "“A entrega é a afirmação."
+      note_emphasis: A evidência em produção
+      note_end: é a prova.”
+      items:
+      - project: G2i
+        label: AMBIENTES DE TREINAMENTO DE IA
+        result: Delegação com escopo e responsabilidade pessoal por revisão, segurança,
+          testes, performance e entrega final.
+        tag: ai
+      - project: Wolf Pro Link
+        label: MODERNIZAÇÃO EM NUVEM
+        result: 60% menos erros em execução e 3× mais usuários simultâneos sem aumentar
+          o custo AWS.
+        tag: aws
+      - project: Aiah
+        label: ATENDIMENTO RESILIENTE COM IA
+        result: Respostas protegidas, transferência humana, fluxos assíncronos e recuperação
+          de falhas de provedores.
+        tag: nodejs
+      - project: Ceros
+        label: PLATAFORMA CORPORATIVA
+        result: Modernização de API e React, acessibilidade, padrões de teste, infraestrutura
+          e colaboração escalável.
+        tag: accessibility
+      primary: EXPLORAR TODO O TRABALHO
+    close:
+      eyebrow: FIM DO CAPÍTULO TRÊS
+      title: Traga o problema
+      emphasis: por trás do ticket.
+      description: Se seu time precisa de um engenheiro que mantenha produto, sistema
+        e caminho de entrega no mesmo quadro, vamos conversar.
+      primary: INICIAR CONVERSA
+      secondary: PERCORRER A JORNADA
+  es:
+    hero:
+      chapter: 03 · INGENIERÍA · CÓMO TRABAJO
+      title: CONVIERTO COMPLEJIDAD
+      emphasis: en entregas.
+      description: Mi trabajo no es solo producir código. Es convertir necesidades
+        inciertas de producto en sistemas que un equipo pueda entender, verificar,
+        operar y seguir mejorando.
+      primary: VER LA EVIDENCIA
+      secondary: INICIAR CONVERSACIÓN
+      legend_primary: PENSAMIENTO SISTÉMICO
+      legend_secondary: PRÁCTICA EN PRODUCCIÓN
+      image_alt: Planos de ingeniería superpuestos conectan interfaces, API, datos,
+        nube, flujos de IA y verificación mediante una única ruta ámbar hasta producción.
+    model:
+      eyebrow: EL MODELO DE TRABAJO
+      title: Entra contexto.
+      emphasis: Sale software confiable.
+      description: La intención de producto, las restricciones, los sistemas existentes
+        y el riesgo operativo pasan por el mismo ciclo antes de convertirse en software.
+        El proceso es iterativo; la responsabilidad es continua.
+      note: El criterio no es una revisión al final. Orienta cada límite, decisión
+        y entrega.
+      figure_label: FIG. 01 · EL SISTEMA DE ENTREGA
+      figure_axis: CONTEXTO · CRITERIO · PRODUCCIÓN
+      figure_caption: 'El criterio de ingeniería es el eje: las entradas se convierten
+        en una entrega que el equipo puede entender, verificar y operar.'
+      figure_alt: Un espacio de trabajo de ingeniería con diagramas de arquitectura,
+        cuaderno, portátil e instrumentos de medición que representa el camino del
+        contexto de producto al software confiable en producción.
+      steps:
+      - number: '01'
+        title: Enmarcar
+        description: Usuario, resultado, restricciones, sistema existente y menor
+          entrega útil.
+      - number: '02'
+        title: Construir
+        description: Cortes verticales entre interfaz, API, datos e infraestructura.
+      - number: '03'
+        title: Verificar
+        description: Revisión, pruebas exploratorias y automatizadas, benchmarks y
+          CI como evidencia.
+      - number: '04'
+        title: Operar
+        description: Señales de producción, incidentes, recuperación y aprendizaje
+          para la siguiente decisión.
+    principles:
+      eyebrow: PRINCIPIOS DE INGENIERÍA
+      title: Criterio antes que
+      emphasis: maquinaria.
+      description: Reglas de trabajo ganadas en plataformas de alto tráfico, SaaS
+        empresarial, migraciones a la nube, productos de IA y bases desconocidas bajo
+        presión de entrega.
+      link: EXPLORAR EL TRABAJO
+      item_label: PRINCIPIO
+      featured_label: DESTACADO
+      items:
+      - number: '01'
+        title: Responder por el resultado de extremo a extremo
+        tag: fullstack
+        description: Una funcionalidad no termina en el pull request. Sigo la intención,
+          arquitectura, entrega, lanzamiento y comportamiento en producción.
+      - number: '02'
+        title: Las restricciones preceden la implementación
+        tag: backend
+        description: Seguridad, forma de los datos, fallos, costo y mantenimiento
+          definen la solución. Nombrarlos temprano evita certezas caras después.
+      - number: '03'
+        title: La confiabilidad forma parte del flujo
+        tag: quality
+        description: Pruebas, observabilidad, recuperación y validación del lanzamiento
+          son entradas del diseño, no una fase final de endurecimiento.
+      - number: '04'
+        title: Hacer comprensible el sistema
+        tag: leadership
+        description: Límites claros, decisiones registradas, convenciones útiles y
+          revisiones enfocadas permiten que la siguiente persona avance sin adivinar.
+      - number: '05'
+        title: Medir antes de optimizar
+        tag: performance
+        description: Benchmarks, señales de producción y pruebas de regresión separan
+          cuellos reales de historias convincentes sobre ellos.
+      - number: '06'
+        title: La IA acelera; los ingenieros responden
+        tag: ai
+        description: Los agentes amplían la capacidad de implementación. Arquitectura,
+          verificación, seguridad, precisión y la decisión final siguen siendo humanas.
+    ai:
+      eyebrow: ENTREGA DE PRODUCTO ACELERADA POR IA
+      title: Los agentes de IA aceleran la entrega.
+      emphasis: Yo asumo el resultado.
+      description: Orquesto agentes de programación como frentes paralelos de ingeniería
+        para llevar funcionalidades completas, y a veces productos enteros, desde
+        la ambigüedad hasta producción con mayor velocidad. Enmarco el problema, defino
+        arquitectura y restricciones, integro y verifico el trabajo y asumo la calidad
+        final y el resultado en producción.
+      figure_label: FIG. 02 · ENTREGA ACELERADA POR AGENTES
+      figure_summary: ENMARCAR · PARALELIZAR · INTEGRAR · ENTREGAR
+      image_alt: Cuatro estaciones robóticas con IA preparan componentes en paralelo
+        mientras una persona ingeniera los integra en un único producto final.
+      phases:
+      - number: '01'
+        title: Enmarcar
+        description: convertir la ambigüedad en resultados y restricciones
+      - number: '02'
+        title: Paralelizar
+        description: ejecutar frentes delimitados de agentes de IA simultáneamente
+      - number: '03'
+        title: Integrar
+        description: revisar, probar, cuestionar y conciliar el trabajo
+      - number: '04'
+        title: Entregar
+        description: asumir el lanzamiento y el resultado en producción
+      delegated_title: CÓMO ACELERAN LOS AGENTES DE IA
+      delegated:
+      - Exploración de la base y opciones de implementación
+      - Cortes verticales enfocados desde criterios de aceptación explícitos
+      - Estructura de pruebas, migraciones y cambios repetibles
+      - Documentación, preparación para revisión y análisis de regresiones
+      owned_title: LO QUE ASUMO DE PRINCIPIO A FIN
+      owned:
+      - Definición de producto, arquitectura y decisiones técnicas
+      - Seguridad, precisión de datos, accesibilidad y modos de fallo
+      - Integración, evaluación, pruebas y observabilidad
+      - Rendimiento, preparación del lanzamiento y resultados en producción
+      note: Los agentes de IA amplían la capacidad de ejecución. Yo asumo las decisiones,
+        la calidad y el resultado.
+      link: VER TRABAJO ACELERADO POR IA
+    proof:
+      eyebrow: LA PRÁCTICA EN PRODUCCIÓN
+      title: Los principios
+      emphasis: dejan evidencia.
+      description: 'Sistemas diferentes, la misma disciplina: entender la restricción
+        real, elegir un límite deliberado, verificar el resultado y llevarlo a producción.'
+      supporting: El proyecto cambia; el estándar de trabajo no. Cada ejemplo conecta
+        una decisión de ingeniería con un resultado bajo restricciones reales.
+      note_label: NOTA DE CAMPO
+      note_watermark: EVIDENCIA
+      note_start: "“La entrega es la afirmación."
+      note_emphasis: La evidencia en producción
+      note_end: es la prueba.”
+      items:
+      - project: G2i
+        label: ENTORNOS DE ENTRENAMIENTO DE IA
+        result: Delegación con alcance y responsabilidad personal por revisión, seguridad,
+          pruebas, rendimiento y entrega final.
+        tag: ai
+      - project: Wolf Pro Link
+        label: MODERNIZACIÓN EN LA NUBE
+        result: 60% menos errores de ejecución y 3× más usuarios simultáneos sin aumentar
+          el costo de AWS.
+        tag: aws
+      - project: Aiah
+        label: ATENCIÓN RESILIENTE CON IA
+        result: Respuestas protegidas, transferencia humana, flujos asíncronos y recuperación
+          ante fallos de proveedores.
+        tag: nodejs
+      - project: Ceros
+        label: PLATAFORMA EMPRESARIAL
+        result: Modernización de API y React, accesibilidad, estándares de prueba,
+          infraestructura y colaboración escalable.
+        tag: accessibility
+      primary: EXPLORAR TODO EL TRABAJO
+    close:
+      eyebrow: FIN DEL CAPÍTULO TRES
+      title: Tráeme el problema
+      emphasis: detrás del ticket.
+      description: Si tu equipo necesita un ingeniero capaz de sostener producto,
+        sistema y ruta de entrega en el mismo marco, conversemos.
+      primary: INICIAR CONVERSACIÓN
+      secondary: RECORRER LA TRAYECTORIA
+work_details:
+  G2i:
+    heading:
+      en: Building AI<br>training environments
+      pt-br: Ambientes para<br>treinar IA
+      es: Entornos para<br>entrenar IA
+    period:
+      en: JAN 2026-PRESENT
+      pt-br: JAN 2026-HOJE
+      es: ENE 2026-HOY
+    role: Senior Software Engineer / AI Engineer
+    challenge: Deliver dependable training environments for a frontier AI lab while
+      working across unfamiliar codebases and customer-facing workstreams.
+    approach:
+    - Turn issue reports into complete changes across frontend, backend, APIs, and
+      databases, then carry them through review and delivery.
+    - Use repeatable benchmarks, indexing, query improvements, and regression tests
+      to solve application and database bottlenecks.
+    - Delegate code creation to AI agents in focused workstreams, then personally
+      review and validate the result for security, accuracy, quality, and release
+      readiness.
+    impact: Personally owned the final quality gate for incidents, fixes, features,
+      and customer delivery using code review, exploratory checks, automated tests,
+      end-to-end validation, and CI.
+    lesson: AI-assisted implementation accelerates delivery when the engineer remains
+      accountable for the context, verification, and final result.
+    metrics:
+    - value: E2E
+      label: FULL-STACK OWNERSHIP
+    - value: CI
+      label: VERIFICATION PATH
+    - value: RL
+      label: TRAINING ENVIRONMENTS
+    translations:
+      pt-br:
+        labels:
+          challenge: DESAFIO
+          role: FUNÇÃO
+          approach: ABORDAGEM
+          impact: IMPACTO
+          lesson: LIÇÃO
+        role: Engenheiro de Software Sênior / Engenheiro de IA
+        challenge: Entregar ambientes de treinamento confiáveis para um laboratório
+          de IA de fronteira, trabalhando em bases de código desconhecidas e em frentes
+          voltadas ao cliente.
+        approach:
+        - Transformar relatos de problemas em mudanças completas no frontend, backend,
+          APIs e bancos de dados, conduzindo-as pela revisão até a entrega.
+        - Usar benchmarks reproduzíveis, indexação, melhorias em consultas e testes
+          de regressão para resolver gargalos de desempenho da aplicação e do banco
+          de dados.
+        - Delegar a criação de código a agentes de IA em frentes bem definidas e revisar
+          e validar pessoalmente o resultado quanto à segurança, precisão, qualidade
+          e prontidão para lançamento.
+        impact: Fui responsável pela verificação final da qualidade de incidentes,
+          correções, funcionalidades e entregas ao cliente, usando revisão de código,
+          testes exploratórios, testes automatizados, validação ponta a ponta e CI.
+        lesson: A implementação assistida por IA acelera a entrega quando o engenheiro
+          continua responsável pelo contexto, pela verificação e pelo resultado final.
+        metrics:
+        - value: E2E
+          label: RESPONSABILIDADE FULL-STACK
+        - value: CI
+          label: FLUXO DE VERIFICAÇÃO
+        - value: RL
+          label: AMBIENTES DE TREINAMENTO
+      es:
+        labels:
+          challenge: DESAFÍO
+          role: FUNCIÓN
+          approach: ENFOQUE
+          impact: IMPACTO
+          lesson: LECCIÓN
+        role: Ingeniero de Software Sénior / Ingeniero de IA
+        challenge: Entregar entornos de entrenamiento confiables para un laboratorio
+          de IA de frontera, trabajando con bases de código desconocidas y en proyectos
+          orientados al cliente.
+        approach:
+        - Convertir informes de problemas en cambios completos en frontend, backend,
+          API y bases de datos, y llevarlos desde la revisión hasta la entrega.
+        - Usar pruebas de rendimiento repetibles, índices, mejoras de consultas y
+          pruebas de regresión para resolver cuellos de botella de la aplicación y
+          la base de datos.
+        - Delegar la creación de código a agentes de IA en tareas bien definidas y
+          revisar y validar personalmente el resultado en seguridad, precisión, calidad
+          y preparación para el lanzamiento.
+        impact: Fui responsable de la verificación final de calidad de incidentes,
+          correcciones, funcionalidades y entregas al cliente, mediante revisión de
+          código, pruebas exploratorias y automatizadas, validación de extremo a extremo
+          e integración continua.
+        lesson: La implementación asistida por IA acelera la entrega cuando el ingeniero
+          sigue siendo responsable del contexto, la verificación y el resultado final.
+        metrics:
+        - value: E2E
+          label: RESPONSABILIDAD FULL-STACK
+        - value: CI
+          label: FLUJO DE VERIFICACIÓN
+        - value: RL
+          label: ENTORNOS DE ENTRENAMIENTO
+  Aiah:
+    heading:
+      en: Engineering with AI<br>LLM customer care
+      pt-br: Engenharia com IA<br>Suporte com LLM
+      es: Ingeniería con IA<br>Soporte con LLM
+    period:
+      en: 2023-2026
+      pt-br: 2023-2026
+      es: 2023-2026
+    role: Senior Full-Stack Developer / AI Engineer
+    challenge: Integrate Meta's WhatsApp API into customer service while preventing
+      invented products, services, and contact numbers. The system also needed high
+      availability and failure recovery across AWS, WhatsApp, and LLM provider outages.
+    approach:
+    - Integrated Meta's WhatsApp API with the customer-service workflow, connecting
+      messages to LLM responses, tool calls, and human handoff.
+    - Built validation and response guardrails to keep product, service, and contact
+      information tied to real business data instead of fabricated model output.
+    - Used GraphQL, asynchronous message processing, RAG with pgvector, and AWS infrastructure
+      to support the product and its recovery paths.
+    - Implemented server-side rendering for public content so the product could be
+      discovered by search engines without giving up the interactive application experience.
+    - Owned application architecture and production delivery, designing recovery behavior
+      for AWS and external API interruptions so conversations could resume safely.
+    impact: Delivered WhatsApp-connected AI customer service with guarded replies,
+      validated workflows, and human handoff. During an AWS outage, no messages were
+      lost; after AWS recovered, the system resumed and answered every message.
+    lesson: 'Customer-facing AI needs both factual guardrails and failure recovery:
+      a fluent reply is not enough if the information is invented or a message is
+      lost.'
+    metrics:
+    - value: LLM
+      label: TOOL-DRIVEN WORKFLOWS
+    - value: RAG
+      label: RETRIEVAL LAYER
+    - value: '0'
+      label: MESSAGES LOST IN AWS OUTAGE
+    translations:
+      pt-br:
+        labels:
+          challenge: DESAFIO
+          role: FUNÇÃO
+          approach: ABORDAGEM
+          impact: IMPACTO
+          lesson: LIÇÃO
+        role: Desenvolvedor Full-Stack Sênior / Engenheiro de IA
+        challenge: Integrar a API do WhatsApp da Meta ao atendimento sem inventar
+          produtos, serviços ou números de contato. O sistema também precisava de
+          alta disponibilidade e recuperação de falhas na AWS, no WhatsApp e nos provedores
+          de LLM.
+        approach:
+        - Integrei a API do WhatsApp da Meta ao fluxo de atendimento, conectando mensagens
+          a respostas do LLM, chamadas de ferramentas e transferência para atendimento
+          humano.
+        - Criei validações e proteções para manter informações sobre produtos, serviços
+          e contatos vinculadas aos dados reais do negócio, evitando conteúdo inventado
+          pelo modelo.
+        - Usei GraphQL, processamento assíncrono de mensagens, RAG com pgvector e
+          infraestrutura AWS para sustentar o produto e seus fluxos de recuperação.
+        - Implementei renderização no servidor para o conteúdo público ser encontrado
+          em buscadores, sem abrir mão da experiência interativa da aplicação.
+        - Assumi a arquitetura da aplicação e a entrega em produção, projetando a
+          recuperação de interrupções da AWS e de APIs externas para que as conversas
+          pudessem continuar com segurança.
+        impact: Entreguei atendimento com IA integrado ao WhatsApp, com respostas
+          protegidas, fluxos validados e transferência para uma pessoa. Durante uma
+          indisponibilidade da AWS, nenhuma mensagem foi perdida; após a recuperação,
+          o sistema voltou a responder a todas elas.
+        lesson: 'Uma IA voltada ao cliente precisa de proteções contra informações
+          inventadas e de recuperação de falhas: uma resposta fluente não basta se
+          uma mensagem se perde.'
+        metrics:
+        - value: LLM
+          label: FLUXOS ORIENTADOS POR FERRAMENTAS
+        - value: RAG
+          label: CAMADA DE RECUPERAÇÃO
+        - value: '0'
+          label: MENSAGENS PERDIDAS NA FALHA DA AWS
+      es:
+        labels:
+          challenge: DESAFÍO
+          role: FUNCIÓN
+          approach: ENFOQUE
+          impact: IMPACTO
+          lesson: LECCIÓN
+        role: Desarrollador Full-Stack Sénior / Ingeniero de IA
+        challenge: Integrar la API de WhatsApp de Meta en la atención al cliente sin
+          inventar productos, servicios ni números de contacto. El sistema también
+          necesitaba alta disponibilidad y recuperación ante fallos de AWS, WhatsApp
+          y los proveedores de LLM.
+        approach:
+        - Integré la API de WhatsApp de Meta en el flujo de atención, conectando mensajes
+          con respuestas del LLM, llamadas a herramientas y transferencia a una persona.
+        - Creé validaciones y salvaguardas para mantener la información sobre productos,
+          servicios y contactos vinculada a datos reales del negocio, evitando contenido
+          inventado por el modelo.
+        - Usé GraphQL, procesamiento asíncrono de mensajes, RAG con pgvector e infraestructura
+          de AWS para sostener el producto y sus rutas de recuperación.
+        - Implementé renderizado en el servidor para que los buscadores encontraran
+          el contenido público, sin renunciar a la experiencia interactiva de la aplicación.
+        - Asumí la arquitectura de la aplicación y la entrega en producción, diseñando
+          la recuperación ante interrupciones de AWS y de API externas para que las
+          conversaciones pudieran continuar de forma segura.
+        impact: Entregué atención con IA integrada con WhatsApp, con respuestas protegidas,
+          flujos validados y transferencia a una persona. Durante una caída de AWS
+          no se perdió ningún mensaje; tras la recuperación, el sistema volvió a responderlos
+          todos.
+        lesson: 'Una IA orientada al cliente necesita protección frente a datos inventados
+          y recuperación ante fallos: una respuesta fluida no basta si se pierde un
+          mensaje.'
+        metrics:
+        - value: LLM
+          label: FLUJOS ORIENTADOS POR HERRAMIENTAS
+        - value: RAG
+          label: CAPA DE RECUPERACIÓN
+        - value: '0'
+          label: MENSAJES PERDIDOS EN LA CAÍDA DE AWS
+  Wolf Pro Link:
+    heading:
+      en: Modernizing an<br>athlete network
+      pt-br: Modernizando uma<br>rede de atletas
+      es: Modernizando una<br>red de atletas
+    period:
+      en: 2024-2026
+      pt-br: 2024-2026
+      es: 2024-2026
+    role: Senior Full-Stack Developer & AI Engineer
+    challenge: Prepare an athlete-focused social network for cloud compute and reliable
+      growth, while preserving availability, cost control, and the pace of product
+      delivery.
+    approach:
+    - Migrated JavaScript to TypeScript and prepared the application and GraphQL API
+      to run on containerized cloud compute.
+    - Built the AWS environment with Docker workloads on ECS Fargate, autoscaling,
+      Nginx and CloudFront caching, and CloudWatch monitoring.
+    - Provisioned infrastructure as code with AWS CDK, created the CI/CD pipeline
+      with GitHub Actions, and migrated AWS accounts without downtime.
+    impact: Reduced runtime errors by 60% and supported 3× more concurrent users without
+      increasing AWS cost, creating more capacity for athletes and professionals to
+      connect reliably.
+    lesson: A platform built around opportunity needs reliable, affordable scale as
+      much as new features.
+    metrics:
+    - value: 60%
+      label: FEWER RUNTIME ERRORS
+    - value: 3×
+      label: CONCURRENT USERS
+    - value: '0'
+      label: DOWNTIME IN MIGRATION
+    translations:
+      pt-br:
+        labels:
+          challenge: DESAFIO
+          role: FUNÇÃO
+          approach: ABORDAGEM
+          impact: IMPACTO
+          lesson: LIÇÃO
+        role: Desenvolvedor Full-Stack Sênior / Engenheiro de IA
+        challenge: Preparar uma rede social para atletas para computação em nuvem
+          e crescimento confiável, preservando disponibilidade, controle de custos
+          e ritmo de entrega do produto.
+        approach:
+        - Migrei JavaScript para TypeScript e preparei a aplicação e a API GraphQL
+          para executar em contêineres na nuvem.
+        - Construí o ambiente AWS com contêineres Docker no ECS Fargate, escalonamento
+          automático, cache com Nginx e CloudFront e monitoramento com CloudWatch.
+        - Provisionei a infraestrutura como código com AWS CDK, criei o pipeline de
+          CI/CD com GitHub Actions e migrei contas da AWS sem indisponibilidade.
+        impact: Reduzi os erros em execução em 60% e sustentei 3× mais usuários simultâneos
+          sem aumentar o custo da AWS, criando capacidade para mais atletas e profissionais
+          se conectarem com confiabilidade.
+        lesson: Uma plataforma construída em torno de oportunidades precisa de escala
+          confiável e acessível tanto quanto de novas funcionalidades.
+        metrics:
+        - value: 60%
+          label: MENOS ERROS EM EXECUÇÃO
+        - value: 3×
+          label: USUÁRIOS SIMULTÂNEOS
+        - value: '0'
+          label: INDISPONIBILIDADE NA MIGRAÇÃO
+      es:
+        labels:
+          challenge: DESAFÍO
+          role: FUNCIÓN
+          approach: ENFOQUE
+          impact: IMPACTO
+          lesson: LECCIÓN
+        role: Desarrollador Full-Stack Sénior / Ingeniero de IA
+        challenge: Preparar una red social para atletas para la computación en la
+          nube y un crecimiento fiable, manteniendo la disponibilidad, el control
+          de costos y el ritmo de entrega del producto.
+        approach:
+        - Migré JavaScript a TypeScript y preparé la aplicación y la API GraphQL para
+          ejecutarse en contenedores en la nube.
+        - Construí el entorno de AWS con contenedores Docker en ECS Fargate, escalado
+          automático, caché con Nginx y CloudFront y monitoreo con CloudWatch.
+        - Aprovisioné la infraestructura como código con AWS CDK, creé el pipeline
+          de CI/CD con GitHub Actions y migré cuentas de AWS sin tiempo de inactividad.
+        impact: Reduje los errores en tiempo de ejecución un 60% y soporté 3× más
+          usuarios simultáneos sin aumentar el costo de AWS, creando capacidad para
+          que más atletas y profesionales se conecten de forma fiable.
+        lesson: Una plataforma centrada en las oportunidades necesita una escala fiable
+          y asequible tanto como nuevas funcionalidades.
+        metrics:
+        - value: 60%
+          label: MENOS ERRORES EN EJECUCIÓN
+        - value: 3×
+          label: USUARIOS SIMULTÁNEOS
+        - value: '0'
+          label: INACTIVIDAD EN LA MIGRACIÓN
+  Freedom:
+    heading:
+      en: Evidence-first<br>paper trading
+      pt-br: Trading simulado<br>com evidências
+      es: Trading simulado<br>con evidencia
+    period:
+      en: 2020-PRESENT
+      pt-br: 2020-HOJE
+      es: 2020-HOY
+    role: Senior Full-Stack Developer
+    challenge: Turn B3 market data and trading research into reproducible paper decisions
+      without look-ahead leakage, invented fills, or unsupported performance claims.
+    approach:
+    - Built canonical market-data ingestion and immutable snapshots with point-in-time
+      identity, correction history, and reproducible feature inputs.
+    - Implemented a deterministic B3 momentum strategy with completed-D1 setup confirmation
+      and backtests that separate signal quality from trade outcomes.
+    - Connected approved decisions to paper-only risk controls, a persistent simulated
+      broker, reconciliation, and idempotent replay after interruptions.
+    - Kept experimental ML behind qualification gates; the current unqualified models
+      and sealed holdout cannot drive the paper strategy.
+    impact: Delivered an operator-runnable paper-trading path whose decisions, simulated
+      fills, and outcomes can be traced and replayed, without claiming proven profitability
+      or real-money execution.
+    lesson: In financial systems, reproducibility, failure recovery, and an honest
+      'not qualified' result are product features, not obstacles to shipping.
+    metrics:
+    - value: PAPER
+      label: SIMULATED EXECUTION
+    - value: REPLAY
+      label: DURABLE DECISIONS
+    - value: SEALED
+      label: ML RESEARCH BOUNDARY
+    translations:
+      pt-br:
+        labels:
+          challenge: DESAFIO
+          role: FUNÇÃO
+          approach: ABORDAGEM
+          impact: IMPACTO
+          lesson: LIÇÃO
+        role: Desenvolvedor Full-Stack Sênior
+        challenge: Transformar dados do mercado B3 e pesquisa de estratégias em decisões
+          simuladas reproduzíveis, sem vazamento de informação futura, execuções inventadas
+          ou promessas de desempenho sem evidência.
+        approach:
+        - Construí a ingestão canônica de dados de mercado e snapshots imutáveis com
+          identidade temporal, histórico de correções e entradas reproduzíveis para
+          indicadores.
+        - Implementei uma estratégia determinística de momentum para a B3, com confirmação
+          por setups após o fechamento diário e backtests que separam a qualidade
+          do sinal do resultado das operações.
+        - Conectei decisões aprovadas a controles de risco exclusivos para simulação,
+          corretora simulada persistente, reconciliação e reprocessamento idempotente
+          após interrupções.
+        - Mantive o ML experimental atrás de critérios de qualificação; os modelos
+          ainda não qualificados e o conjunto de teste protegido não podem orientar
+          a estratégia simulada.
+        impact: Entreguei um fluxo executável de trading simulado, com decisões, execuções
+          simuladas e resultados rastreáveis e reproduzíveis, sem alegar lucratividade
+          comprovada ou operação com dinheiro real.
+        lesson: Em sistemas financeiros, reprodutibilidade, recuperação de falhas
+          e um resultado honesto de 'não qualificado' são funcionalidades do produto,
+          não obstáculos à entrega.
+        metrics:
+        - value: PAPER
+          label: EXECUÇÃO SIMULADA
+        - value: REPLAY
+          label: DECISÕES PERSISTIDAS
+        - value: SELADO
+          label: LIMITE DA PESQUISA EM ML
+      es:
+        labels:
+          challenge: DESAFÍO
+          role: FUNCIÓN
+          approach: ENFOQUE
+          impact: IMPACTO
+          lesson: LECCIÓN
+        role: Desarrollador Full-Stack Sénior
+        challenge: Convertir datos del mercado B3 e investigación de estrategias en
+          decisiones simuladas reproducibles, sin filtración de información futura,
+          ejecuciones inventadas ni promesas de rendimiento sin evidencia.
+        approach:
+        - Construí la ingesta canónica de datos de mercado y snapshots inmutables
+          con identidad temporal, historial de correcciones y entradas reproducibles
+          para indicadores.
+        - Implementé una estrategia determinista de momentum para B3, con confirmación
+          por setups tras el cierre diario y backtests que separan la calidad de la
+          señal del resultado de las operaciones.
+        - Conecté decisiones aprobadas con controles de riesgo exclusivos para simulación,
+          bróker simulado persistente, conciliación y reprocesamiento idempotente
+          tras interrupciones.
+        - Mantuve el ML experimental detrás de criterios de calificación; los modelos
+          aún no calificados y el conjunto de prueba protegido no pueden dirigir la
+          estrategia simulada.
+        impact: Entregué un flujo operable de trading simulado, con decisiones, ejecuciones
+          simuladas y resultados trazables y reproducibles, sin afirmar rentabilidad
+          demostrada ni operar con dinero real.
+        lesson: En sistemas financieros, la reproducibilidad, la recuperación ante
+          fallos y un resultado honesto de 'no calificado' son funciones del producto,
+          no obstáculos para entregarlo.
+        metrics:
+        - value: PAPER
+          label: EJECUCIÓN SIMULADA
+        - value: REPLAY
+          label: DECISIONES PERSISTIDAS
+        - value: SELLADO
+          label: LÍMITE DE INVESTIGACIÓN ML
+  Redestina:
+    heading:
+      en: Container transfer<br>coordination
+      pt-br: Redirecionamento<br>de contêineres
+      es: Redirección de<br>contenedores
+    period:
+      en: 2023-2026
+      pt-br: 2023-2026
+      es: 2023-2026
+    role: Senior Full-Stack Developer
+    challenge: Coordinate container transfers between port terminals when arrivals,
+      documentation, and stakeholder notifications must follow a reliable sequence
+      with secure certificate-based access.
+    approach:
+    - Monitored container arrivals in an external system and initiated the transfer
+      workflow when action was needed.
+    - Coordinated checks, documentation, and notifications in the required order while
+      safeguarding certificate-based access.
+    - Used DynamoDB Streams and SQS to drive downstream work and reprocess failed
+      tasks.
+    - Implemented server-side rendering for public pages, improving their search visibility
+      while keeping the operational application interactive.
+    - Supported delivery through code review, engineering guidance, and junior-developer
+      mentoring.
+    impact: Improved container handoff reliability through ordered steps and retryable
+      tasks, while strengthening team delivery through code reviews and mentoring
+      junior developers.
+    lesson: 'In logistics, reliability is a workflow property: secure access, ordered
+      steps, and failure recovery matter as much as the happy path.'
+    metrics:
+    - value: AUTO
+      label: ARRIVAL MONITORING
+    - value: ORDER
+      label: COORDINATED HANDOFFS
+    - value: RETRY
+      label: FAILED TASK RECOVERY
+    translations:
+      pt-br:
+        labels:
+          challenge: DESAFIO
+          role: FUNÇÃO
+          approach: ABORDAGEM
+          impact: IMPACTO
+          lesson: LIÇÃO
+        role: Desenvolvedor Full-Stack Sênior
+        challenge: Coordenar transferências de contêineres entre terminais portuários,
+          garantindo que chegadas, documentação e notificações sigam a ordem correta
+          com acesso seguro por certificado.
+        approach:
+        - Monitorei a chegada de contêineres em um sistema externo e iniciei o fluxo
+          de transferência quando era preciso agir.
+        - Coordenei verificações, documentação e notificações na ordem necessária,
+          protegendo o acesso por certificado.
+        - Usei DynamoDB Streams e SQS para acionar as próximas etapas e reprocessar
+          tarefas com falha.
+        - Implementei renderização no servidor para páginas públicas, melhorando sua
+          encontrabilidade em buscadores e mantendo a aplicação operacional interativa.
+        - Apoiei a entrega com revisão de código, orientação técnica e mentoria de
+          desenvolvedores iniciantes.
+        impact: Tornei as transferências mais confiáveis com etapas ordenadas e reprocessamento
+          de falhas, enquanto fortalecia a entrega do time com revisões de código
+          e mentoria de desenvolvedores juniores.
+        lesson: 'Em logística, confiabilidade depende do fluxo inteiro: acesso seguro,
+          etapas na ordem certa e recuperação de falhas são tão importantes quanto
+          o caminho ideal.'
+        metrics:
+        - value: AUTO
+          label: MONITORAMENTO DE CHEGADAS
+        - value: ORDEM
+          label: ETAPAS COORDENADAS
+        - value: FILAS
+          label: REPROCESSAMENTO DE FALHAS
+      es:
+        labels:
+          challenge: DESAFÍO
+          role: FUNCIÓN
+          approach: ENFOQUE
+          impact: IMPACTO
+          lesson: LECCIÓN
+        role: Desarrollador Full-Stack Sénior
+        challenge: Coordinar traslados de contenedores entre terminales portuarias,
+          asegurando que llegadas, documentación y avisos sigan la secuencia correcta
+          con acceso seguro mediante certificado.
+        approach:
+        - Supervisé la llegada de contenedores en un sistema externo e inicié el flujo
+          de traslado cuando era necesario actuar.
+        - Coordiné verificaciones, documentación y avisos en el orden requerido, protegiendo
+          el acceso mediante certificado.
+        - Usé DynamoDB Streams y SQS para activar los pasos siguientes y reprocesar
+          tareas fallidas.
+        - Implementé renderizado en el servidor para páginas públicas, mejorando su
+          visibilidad en buscadores y manteniendo interactiva la aplicación operativa.
+        - Apoyé la entrega con revisión de código, orientación técnica y mentoría
+          a desarrolladores principiantes.
+        impact: Hice más fiables los traslados con pasos ordenados y reprocesamiento
+          de fallos, mientras fortalecía las entregas del equipo mediante revisiones
+          de código y mentoría a desarrolladores júnior.
+        lesson: 'En logística, la fiabilidad depende de todo el flujo: acceso seguro,
+          pasos ordenados y recuperación ante fallos importan tanto como el camino
+          ideal.'
+        metrics:
+        - value: AUTO
+          label: MONITOREO DE LLEGADAS
+        - value: ORDEN
+          label: PASOS COORDINADOS
+        - value: COLAS
+          label: REPROCESAMIENTO DE FALLOS
+  Rocketicons:
+    heading:
+      en: Building an icon<br>toolkit
+      pt-br: Criando um kit<br>de ícones
+      es: Creando un kit<br>de iconos
+    period:
+      en: 2025-PRESENT
+      pt-br: 2025-HOJE
+      es: 2025-HOY
+    role: Co-creator & Maintainer
+    challenge: Make large icon collections practical for web and native apps without
+      forcing entire libraries into application bundles, while keeping the public
+      catalog affordable to operate.
+    approach:
+    - Together, we built a CLI that initializes TypeScript projects and writes selected
+      icon components into local source for review and version control.
+    - We developed shared rendering utilities and Tailwind-compatible styling for
+      React and React Native.
+    - Built on an SSR foundation to generate the localized explorer and versioned
+      catalog as a static site on Cloudflare Pages after Vercel and AWS Amplify became
+      too expensive.
+    - Designed SEO for search engines and AI agents so the public catalog can be discovered
+      and understood.
+    impact: Developers can keep only the icons they choose in their own codebase,
+      with a consistent component API across web and native projects; the public catalog
+      is generated from an SSR foundation and delivered statically on Cloudflare Pages.
+    lesson: 'For open source, architecture includes hosting economics: simplifying
+      delivery can keep a useful project sustainable.'
+    metrics:
+    - value: LOCAL
+      label: SELECTED ICON SOURCE
+    - value: WEB/RN
+      label: SHARED COMPONENT API
+    - value: STATIC
+      label: CLOUDFLARE PAGES
+    translations:
+      pt-br:
+        labels:
+          challenge: DESAFIO
+          role: FUNÇÃO
+          approach: ABORDAGEM
+          impact: IMPACTO
+          lesson: LIÇÃO
+        role: Cocriador e mantenedor
+        challenge: Tornar grandes coleções de ícones práticas para aplicações web
+          e nativas, sem levar bibliotecas inteiras para o bundle, e manter o catálogo
+          público viável financeiramente.
+        approach:
+        - Juntos, criamos uma CLI que configura projetos TypeScript e grava os componentes
+          de ícones escolhidos no código local, onde podem ser revisados e versionados.
+        - Desenvolvemos utilitários de renderização e estilos compatíveis com Tailwind
+          para React e React Native.
+        - Usamos uma base com renderização no servidor para gerar o explorador localizado
+          e o catálogo versionado como site estático no Cloudflare Pages, depois que
+          Vercel e AWS Amplify ficaram caros demais para o projeto.
+        - Projetei o SEO para buscadores e agentes de IA encontrarem e entenderem
+          o catálogo público.
+        impact: Desenvolvedores mantêm apenas os ícones escolhidos no próprio código,
+          com uma API de componentes consistente para projetos web e nativos; o catálogo
+          público é gerado a partir de uma base com renderização no servidor e entregue
+          estaticamente no Cloudflare Pages.
+        lesson: 'Em projetos de código aberto, a arquitetura inclui o custo de hospedagem:
+          simplificar a entrega pode manter o projeto sustentável.'
+        metrics:
+        - value: LOCAL
+          label: CÓDIGO DOS ÍCONES ESCOLHIDOS
+        - value: WEB/RN
+          label: API DE COMPONENTES COMPARTILHADA
+        - value: ESTÁTICO
+          label: CLOUDFLARE PAGES
+      es:
+        labels:
+          challenge: DESAFÍO
+          role: FUNCIÓN
+          approach: ENFOQUE
+          impact: IMPACTO
+          lesson: LECCIÓN
+        role: Cocreador y mantenedor
+        challenge: Hacer prácticas las grandes colecciones de iconos para aplicaciones
+          web y nativas, sin llevar bibliotecas completas al bundle, y mantener viable
+          el costo del catálogo público.
+        approach:
+        - Juntos, creamos una CLI que configura proyectos TypeScript y escribe los
+          componentes de iconos elegidos en el código local para revisarlos y versionarlos.
+        - Desarrollamos utilidades de renderizado y estilos compatibles con Tailwind
+          para React y React Native.
+        - Usamos una base de renderizado en el servidor para generar el explorador
+          localizado y el catálogo versionado como sitio estático en Cloudflare Pages,
+          después de que Vercel y AWS Amplify resultaran demasiado costosos para el
+          proyecto.
+        - Diseñé el SEO para que buscadores y agentes de IA encuentren y entiendan
+          el catálogo público.
+        impact: Los desarrolladores conservan solo los iconos elegidos en su propio
+          código, con una API de componentes coherente para proyectos web y nativos;
+          el catálogo público se genera desde una base de renderizado en el servidor
+          y se entrega estáticamente en Cloudflare Pages.
+        lesson: 'En código abierto, la arquitectura incluye el costo de alojamiento:
+          simplificar la entrega puede mantener sostenible el proyecto.'
+        metrics:
+        - value: LOCAL
+          label: CÓDIGO DE ICONOS ELEGIDOS
+        - value: WEB/RN
+          label: API DE COMPONENTES COMPARTIDA
+        - value: ESTÁTICO
+          label: CLOUDFLARE PAGES
+  Apolo Live:
+    heading:
+      en: Connecting musicians<br>to opportunities
+      pt-br: Músicos e<br>oportunidades
+      es: Músicos y<br>oportunidades
+    period:
+      en: MAY 2023-NOV 2023
+      pt-br: MAI 2023-NOV 2023
+      es: MAY 2023-NOV 2023
+    role: Full-Stack Developer
+    challenge: Help musicians find gigs, connect, and showcase their work on slower
+      connections and modest devices, while making public content discoverable and
+      the web/mobile experience maintainable.
+    approach:
+    - Owned full-stack web development using Google Cloud Platform (GCP), researched
+      the audience's connectivity and device constraints, and used the findings to
+      guide a responsive interface without a dedicated UI/UX specialist.
+    - Improved loading and perceived responsiveness with lazy loading, BlurHash image
+      placeholders, and loading skeletons.
+    - Implemented server-side rendering for search-visible public content while retaining
+      interactive application behavior and supporting the advertising model.
+    - Initiated a migration from Flutter to React Native to share code across web
+      and mobile and address functionality drifting between platforms.
+    impact: Delivered a musician platform shaped by real audience constraints, with
+      faster-feeling loading, search-visible public content, and a path toward more
+      consistent cross-platform delivery.
+    lesson: 'Audience research should shape engineering decisions: performance, discoverability,
+      usability, and maintenance capacity are connected product concerns.'
+    metrics:
+    - value: SSR
+      label: SEARCH-VISIBLE CONTENT
+    - value: UX
+      label: SLOW-CONNECTION DESIGN
+    - value: RN
+      label: MOBILE MODERNIZATION
+    translations:
+      pt-br:
+        labels:
+          challenge: DESAFIO
+          role: FUNÇÃO
+          approach: ABORDAGEM
+          impact: IMPACTO
+          lesson: LIÇÃO
+        role: Desenvolvedor Full-Stack
+        challenge: Ajudar músicos a encontrar apresentações, criar conexões e mostrar
+          seu trabalho mesmo com conexões lentas e dispositivos modestos, mantendo
+          o conteúdo encontrável e a experiência web/mobile sustentável.
+        approach:
+        - Fui responsável pelo desenvolvimento web full-stack com Google Cloud Platform
+          (GCP), pesquisei as limitações de conexão e de dispositivos do público e
+          usei os resultados para orientar uma interface responsiva, sem apoio de
+          um profissional dedicado de UI/UX.
+        - Melhorei o carregamento e a percepção de velocidade com lazy loading, placeholders
+          de imagem com BlurHash e esqueletos de carregamento.
+        - Implementei renderização no servidor para que o conteúdo público fosse encontrado
+          em buscadores, mantendo a interatividade e apoiando o modelo de publicidade.
+        - Iniciei a migração de Flutter para React Native para compartilhar código
+          entre web e mobile e reduzir divergências de funcionalidades entre plataformas.
+        impact: Entreguei uma plataforma para músicos orientada pelas condições reais
+          do público, com carregamento mais ágil na percepção, conteúdo público encontrável
+          e um caminho para maior consistência entre plataformas.
+        lesson: 'A pesquisa com o público deve orientar a engenharia: desempenho,
+          descoberta, usabilidade e capacidade de manutenção são partes do mesmo produto.'
+        metrics:
+        - value: SSR
+          label: CONTEÚDO ENCONTRÁVEL
+        - value: UX
+          label: CONEXÕES LENTAS
+        - value: RN
+          label: MODERNIZAÇÃO MOBILE
+      es:
+        labels:
+          challenge: DESAFÍO
+          role: FUNCIÓN
+          approach: ENFOQUE
+          impact: IMPACTO
+          lesson: LECCIÓN
+        role: Desarrollador Full-Stack
+        challenge: Ayudar a músicos a encontrar actuaciones, conectar y mostrar su
+          trabajo incluso con conexiones lentas y dispositivos modestos, manteniendo
+          el contenido visible en buscadores y la experiencia web/móvil sostenible.
+        approach:
+        - Me encargué del desarrollo web full-stack con Google Cloud Platform (GCP),
+          investigué las limitaciones de conexión y dispositivos de la audiencia y
+          usé los hallazgos para orientar una interfaz adaptable, sin un especialista
+          de UI/UX dedicado.
+        - Mejoré la carga y la percepción de velocidad con lazy loading, marcadores
+          de imagen con BlurHash y esqueletos de carga.
+        - Implementé renderizado en el servidor para que los buscadores encontraran
+          el contenido público, sin perder interactividad y apoyando el modelo publicitario.
+        - Inicié la migración de Flutter a React Native para compartir código entre
+          web y móvil y reducir las diferencias de funcionalidad entre plataformas.
+        impact: Entregué una plataforma para músicos basada en las condiciones reales
+          de la audiencia, con una carga percibida más ágil, contenido público visible
+          en buscadores y una vía hacia mayor coherencia entre plataformas.
+        lesson: 'La investigación de la audiencia debe guiar la ingeniería: rendimiento,
+          descubrimiento, usabilidad y capacidad de mantenimiento son partes del mismo
+          producto.'
+        metrics:
+        - value: SSR
+          label: CONTENIDO EN BUSCADORES
+        - value: UX
+          label: CONEXIONES LENTAS
+        - value: RN
+          label: MODERNIZACIÓN MÓVIL
+  Ceros:
+    heading:
+      en: Modernizing a<br>creative platform
+      pt-br: Modernizando uma<br>plataforma criativa
+      es: Modernizando una<br>plataforma creativa
+    period:
+      en: JUL 2019-APR 2023
+      pt-br: JUL 2019-ABR 2023
+      es: JUL 2019-ABR 2023
+    role: Senior Full Stack Developer / Senior Software Engineer
+    challenge: Modernize an enterprise creative SaaS platform while improving accessibility,
+      platform reliability, and the maintainability of a large existing system.
+    approach:
+    - Co-owned analysis and trade-offs for a message-driven NestJS API architecture;
+      made API documentation enforceable with TypeScript decorators and ESLint.
+    - Migrated legacy Backbone.js components to React and improved keyboard and screen-reader
+      access across customer-created interactive content.
+    - Standardized Docker development environments, optimized Jenkins and container
+      builds, and supported the Fastly-to-Cloudflare migration with Terraform.
+    - Expanded unit, integration, and end-to-end testing, researched scalable collaboration,
+      and mentored engineers through platform changes.
+    impact: Strengthened the platform's foundations with clearer API contracts, more
+      accessible interfaces, broader test coverage, and more repeatable development
+      and delivery workflows.
+    lesson: Enterprise modernization works when architecture, accessibility, delivery
+      tooling, and team practice evolve together.
+    metrics:
+    - value: API
+      label: ARCHITECTURE OWNERSHIP
+    - value: A11Y
+      label: PRODUCT QUALITY
+    - value: E2E
+      label: REGRESSION COVERAGE
+    translations:
+      pt-br:
+        labels:
+          challenge: DESAFIO
+          role: FUNÇÃO
+          approach: ABORDAGEM
+          impact: IMPACTO
+          lesson: LIÇÃO
+        role: Desenvolvedor Full-Stack Sênior / Engenheiro de Software Sênior
+        challenge: Modernizar uma plataforma SaaS de criação, melhorando a acessibilidade,
+          a confiabilidade e a manutenção de um sistema grande e já existente.
+        approach:
+        - Participei da análise e das decisões de arquitetura para APIs NestJS orientadas
+          a mensagens; tornei a documentação das APIs verificável com decorators TypeScript
+          e ESLint.
+        - Migrei componentes legados de Backbone.js para React e melhorei a navegação
+          por teclado e o acesso por leitores de tela em conteúdos interativos criados
+          por clientes.
+        - Padronizei ambientes de desenvolvimento com Docker, otimizei builds com
+          Jenkins e contêineres e apoiei a migração de Fastly para Cloudflare com
+          Terraform.
+        - Ampliei testes unitários, de integração e ponta a ponta, pesquisei colaboração
+          em escala e orientei engenheiros durante as mudanças na plataforma.
+        impact: Fortaleci a base da plataforma com contratos de API mais claros, interfaces
+          mais acessíveis, maior cobertura de testes e fluxos de desenvolvimento e
+          entrega mais reproduzíveis.
+        lesson: A modernização de uma plataforma se sustenta quando arquitetura, acessibilidade,
+          ferramentas de entrega e práticas da equipe evoluem juntas.
+        metrics:
+        - value: API
+          label: ARQUITETURA
+        - value: A11Y
+          label: ACESSIBILIDADE
+        - value: E2E
+          label: COBERTURA DE REGRESSÃO
+      es:
+        labels:
+          challenge: DESAFÍO
+          role: FUNCIÓN
+          approach: ENFOQUE
+          impact: IMPACTO
+          lesson: LECCIÓN
+        role: Desarrollador Full-Stack Sénior / Ingeniero de Software Sénior
+        challenge: Modernizar una plataforma SaaS creativa, mejorando la accesibilidad,
+          la fiabilidad y el mantenimiento de un sistema grande ya existente.
+        approach:
+        - Participé en el análisis y las decisiones de arquitectura para API NestJS
+          basadas en mensajes; hice verificable la documentación de las API con decoradores
+          de TypeScript y ESLint.
+        - Migré componentes heredados de Backbone.js a React y mejoré la navegación
+          por teclado y el acceso con lectores de pantalla en contenidos interactivos
+          creados por clientes.
+        - Estandaricé entornos de desarrollo con Docker, optimicé builds con Jenkins
+          y contenedores y apoyé la migración de Fastly a Cloudflare con Terraform.
+        - Amplié las pruebas unitarias, de integración y de extremo a extremo, investigué
+          la colaboración a escala y orienté a ingenieros durante los cambios de la
+          plataforma.
+        impact: Fortalecí los cimientos de la plataforma con contratos de API más
+          claros, interfaces más accesibles, mayor cobertura de pruebas y procesos
+          de desarrollo y entrega más reproducibles.
+        lesson: La modernización de una plataforma perdura cuando arquitectura, accesibilidad,
+          herramientas de entrega y prácticas del equipo evolucionan juntas.
+        metrics:
+        - value: API
+          label: ARQUITECTURA
+        - value: A11Y
+          label: ACCESIBILIDAD
+        - value: E2E
+          label: COBERTURA DE REGRESIÓN
+  Crossover:
+    heading:
+      en: Modernizing enterprise<br>applications
+      pt-br: Modernização<br>de sistemas
+      es: Modernización<br>de software
+    period:
+      en: FEB 2016-JUN 2019
+      pt-br: FEV 2016-JUN 2019
+      es: FEB 2016-JUN 2019
+    role: Front End Developer / Software Architect
+    challenge: Keep enterprise applications moving while replacing aging technology
+      foundations and making delivery and infrastructure more repeatable.
+    approach:
+    - Led an Adobe Flex-to-AngularJS migration for a legacy HR platform and integrated
+      IBM Watson into an educational application.
+    - Implemented CI/CD workflows, Docker-based environments for applications and
+      databases, and Terraform during DevOps work.
+    - Validated IIS and Microsoft SQL Server workloads in Windows containers, creating
+      evidence for a lower-cost shared Azure infrastructure approach.
+    impact: Modernized foundations and delivery practice across internal and client-facing
+      systems while improving maintainability and infrastructure utilization.
+    lesson: A proof of concept is most useful when it turns a disputed infrastructure
+      direction into an informed decision.
+    metrics:
+    - value: CI/CD
+      label: REPEATABLE DELIVERY
+    - value: AI
+      label: TUTORING INTEGRATION
+    - value: DX
+      label: CONTAINERIZED ENVIRONMENTS
+    translations:
+      pt-br:
+        labels:
+          challenge: DESAFIO
+          role: FUNÇÃO
+          approach: ABORDAGEM
+          impact: IMPACTO
+          lesson: LIÇÃO
+        role: Desenvolvedor Front-End / Arquiteto de Software
+        challenge: Manter aplicações corporativas em operação enquanto substituía
+          tecnologias antigas e tornava a entrega e a infraestrutura mais reproduzíveis.
+        approach:
+        - Liderei a migração de Adobe Flex para AngularJS em uma plataforma legada
+          de RH e integrei IBM Watson a uma aplicação educacional.
+        - Implementei fluxos de CI/CD, ambientes com Docker para aplicações e bancos
+          de dados e trabalhei com Terraform durante a experiência em DevOps.
+        - Validei cargas de IIS e Microsoft SQL Server em contêineres Windows, produzindo
+          evidências para uma abordagem de infraestrutura Azure compartilhada e de
+          menor custo.
+        impact: Modernizei a base tecnológica e a prática de entrega de sistemas internos
+          e voltados a clientes, melhorando a manutenção e o aproveitamento da infraestrutura.
+        lesson: Uma prova de conceito é mais útil quando transforma uma decisão de
+          infraestrutura contestada em uma escolha baseada em evidências.
+        metrics:
+        - value: CI/CD
+          label: ENTREGA REPRODUZÍVEL
+        - value: IA
+          label: INTEGRAÇÃO EDUCACIONAL
+        - value: DX
+          label: AMBIENTES EM CONTÊINERES
+      es:
+        labels:
+          challenge: DESAFÍO
+          role: FUNCIÓN
+          approach: ENFOQUE
+          impact: IMPACTO
+          lesson: LECCIÓN
+        role: Desarrollador Front-End / Arquitecto de Software
+        challenge: Mantener en funcionamiento aplicaciones empresariales mientras
+          sustituía tecnologías antiguas y hacía más reproducibles la entrega y la
+          infraestructura.
+        approach:
+        - Lideré la migración de Adobe Flex a AngularJS en una plataforma heredada
+          de RR. HH. e integré IBM Watson en una aplicación educativa.
+        - Implementé flujos de CI/CD, entornos con Docker para aplicaciones y bases
+          de datos, y trabajé con Terraform durante mi experiencia en DevOps.
+        - Validé cargas de IIS y Microsoft SQL Server en contenedores Windows, aportando
+          evidencia para una infraestructura compartida en Azure de menor costo.
+        impact: Modernicé la base tecnológica y las prácticas de entrega de sistemas
+          internos y orientados a clientes, mejorando el mantenimiento y el uso de
+          la infraestructura.
+        lesson: Una prueba de concepto es más útil cuando convierte una decisión de
+          infraestructura discutida en una elección basada en evidencias.
+        metrics:
+        - value: CI/CD
+          label: ENTREGA REPRODUCIBLE
+        - value: IA
+          label: INTEGRACIÓN EDUCATIVA
+        - value: DX
+          label: ENTORNOS EN CONTENEDORES
+  Level Up Games:
+    heading:
+      en: Building game-publishing<br>platforms
+      pt-br: Plataformas<br>de jogos
+      es: Plataformas<br>de videojuegos
+    period:
+      en: FEB 2008-FEB 2016
+      pt-br: FEV 2008-FEV 2016
+      es: FEB 2008-FEB 2016
+    role: Lead Developer
+    challenge: At what was then Brazil's largest online-game publisher, keep a site
+      on self-managed dedicated servers responsive under thousands of simultaneous
+      requests while leading a six-person engineering team.
+    approach:
+    - Delivered and modernized web, e-commerce, billing, payment, and large-file delivery
+      systems using PHP, .NET, AngularJS, and Yii.
+    - Built the CMS that gave editors access to site content, worked closely with
+      marketing to launch campaigns, and delivered an early banner-serving system
+      for the game websites.
+    - Owned web architecture across SEO, accessibility, responsive and mobile-first
+      development, and performance measurement with Google Analytics, Tag Manager,
+      PageSpeed Insights, and Core Web Vitals.
+    - When I arrived, the web farm ran only Apache. I put Tux in front of it, then
+      later moved to Varnish with Nginx to serve heavy traffic more efficiently; I
+      also tuned the backend and added monitoring and incident-response integrations.
+    - Introduced Jenkins CI and blue-green deployment practices; mentored engineers
+      through reviews, training, SOLID principles, and testing.
+    impact: Made self-managed servers more efficient under thousands of simultaneous
+      requests while sustaining editorial publishing, campaign delivery, reliable
+      releases, and the growth of a six-person team.
+    lesson: Leadership is holding the product, the operating system, and the growth
+      of the team in view at the same time.
+    metrics:
+    - value: '6'
+      label: ENGINEERS LED
+    - value: 1000s
+      label: SIMULTANEOUS REQUESTS
+    - value: CI
+      label: REPEATABLE RELEASES
+    translations:
+      pt-br:
+        labels:
+          challenge: DESAFIO
+          role: FUNÇÃO
+          approach: ABORDAGEM
+          impact: IMPACTO
+          lesson: LIÇÃO
+        role: Líder de Desenvolvimento
+        challenge: Na então maior publicadora de jogos online do Brasil, manter responsivo
+          um site em servidores dedicados administrados por nós, sob milhares de requisições
+          simultâneas, enquanto liderava uma equipe de seis engenheiros.
+        approach:
+        - Entreguei e modernizei sistemas web, comércio eletrônico, cobrança, pagamentos
+          e distribuição de arquivos grandes com PHP, .NET, AngularJS e Yii.
+        - Criei o CMS que deu aos editores acesso ao conteúdo do site, trabalhei próximo
+          ao marketing para lançar campanhas e entreguei um dos primeiros sistemas
+          de veiculação de banners para os sites de jogos.
+        - Fui responsável pela arquitetura web, incluindo SEO, acessibilidade, desenvolvimento
+          responsivo e mobile-first e medição de desempenho com Google Analytics,
+          Tag Manager, PageSpeed Insights e Core Web Vitals.
+        - Quando cheguei, a infraestrutura web usava apenas Apache. Coloquei Tux à
+          frente dele e, mais tarde, migrei para Varnish com Nginx para atender ao
+          tráfego com mais eficiência; também ajustei o backend e acrescentei monitoramento
+          e integrações para resposta a incidentes.
+        - Introduzi CI com Jenkins e deploys blue-green; orientei engenheiros com
+          revisões, treinamentos, princípios SOLID e testes.
+        impact: Tornei os servidores administrados por nós mais eficientes sob milhares
+          de requisições simultâneas, mantendo a publicação editorial, a entrega de
+          campanhas, os lançamentos confiáveis e o desenvolvimento da equipe de seis
+          pessoas.
+        lesson: Liderar é cuidar ao mesmo tempo do produto, da operação e do crescimento
+          da equipe.
+        metrics:
+        - value: '6'
+          label: ENGENHEIROS LIDERADOS
+        - value: 1000s
+          label: REQUISIÇÕES SIMULTÂNEAS
+        - value: CI
+          label: ENTREGAS REPRODUZÍVEIS
+      es:
+        labels:
+          challenge: DESAFÍO
+          role: FUNCIÓN
+          approach: ENFOQUE
+          impact: IMPACTO
+          lesson: LECCIÓN
+        role: Líder de Desarrollo
+        challenge: En la entonces mayor editora de juegos online de Brasil, mantener
+          ágil un sitio en servidores dedicados administrados por nosotros, bajo miles
+          de solicitudes simultáneas, mientras lideraba un equipo de seis ingenieros.
+        approach:
+        - Entregué y modernicé sistemas web, comercio electrónico, facturación, pagos
+          y distribución de archivos grandes con PHP, .NET, AngularJS y Yii.
+        - Construí el CMS que dio a los editores acceso al contenido del sitio, trabajé
+          cerca de marketing para lanzar campañas y entregué uno de los primeros sistemas
+          de publicación de banners para los sitios de juegos.
+        - Fui responsable de la arquitectura web, incluido SEO, accesibilidad, desarrollo
+          adaptable y mobile-first, y medición de rendimiento con Google Analytics,
+          Tag Manager, PageSpeed Insights y Core Web Vitals.
+        - Cuando llegué, la infraestructura web usaba solo Apache. Puse Tux delante
+          de él y, más adelante, migré a Varnish con Nginx para atender el tráfico
+          con mayor eficiencia; también ajusté el backend y añadí monitoreo e integraciones
+          para responder a incidentes.
+        - Introduje CI con Jenkins y despliegues blue-green; orienté a ingenieros
+          mediante revisiones, formación, principios SOLID y pruebas.
+        impact: Hice más eficientes los servidores administrados por nosotros ante
+          miles de solicitudes simultáneas, manteniendo la publicación editorial,
+          la entrega de campañas, los lanzamientos fiables y el desarrollo del equipo
+          de seis personas.
+        lesson: Liderar es atender al mismo tiempo el producto, la operación y el
+          crecimiento del equipo.
+        metrics:
+        - value: '6'
+          label: INGENIEROS LIDERADOS
+        - value: 1000s
+          label: SOLICITUDES SIMULTÁNEAS
+        - value: CI
+          label: ENTREGAS REPRODUCIBLES
+  Consoft:
+    heading:
+      en: Infrastructure<br>and software
+      pt-br: Infraestrutura<br>e software
+      es: Infraestructura<br>y software
+    role: Infrastructure Support / Web Development
+    challenge: Keep public-sector IT services running across mixed server and network
+      environments while modernizing systems and building internal tools for operational
+      needs.
+    approach:
+    - Supported the Windows NT-to-Windows 2000 Server migration and administered Windows
+      domains and Active Directory.
+    - Implemented and maintained Linux DNS services, supported Solaris email systems,
+      and troubleshot TCP/IP connectivity, network security, and user issues.
+    - Built a PHP and MySQL application for tracking process status, linking software
+      delivery to day-to-day business and infrastructure requirements.
+    impact: Supported essential infrastructure and delivered an internal process-tracking
+      tool while gaining practical experience across servers, networks, operating
+      systems, and applications.
+    lesson: Understanding deployment environments and failures across system boundaries
+      became the foundation for my later work in software architecture, DevOps, infrastructure
+      as code, and CI/CD.
+    metrics:
+    - value: AD
+      label: WINDOWS DOMAINS
+    - value: DNS
+      label: LINUX SERVICES
+    - value: PHP
+      label: PROCESS TRACKING
+    translations:
+      pt-br:
+        labels:
+          challenge: DESAFIO
+          role: FUNÇÃO
+          approach: ABORDAGEM
+          impact: IMPACTO
+          lesson: LIÇÃO
+        role: Suporte de Infraestrutura / Desenvolvimento Web
+        challenge: Manter serviços de TI do setor público em operação em ambientes
+          mistos de servidores e redes, modernizando sistemas e criando ferramentas
+          internas para necessidades operacionais.
+        approach:
+        - Apoiei a migração de Windows NT para Windows 2000 Server e administrei domínios
+          Windows e Active Directory.
+        - Implementei e mantive serviços de DNS em Linux, apoiei sistemas de e-mail
+          em Solaris e diagnostiquei problemas de conectividade TCP/IP, segurança
+          de rede e usuários.
+        - Desenvolvi uma aplicação em PHP e MySQL para acompanhar o andamento de processos,
+          conectando a entrega de software às necessidades do negócio e da infraestrutura.
+        impact: Apoiei serviços essenciais de infraestrutura e entreguei uma ferramenta
+          interna de acompanhamento de processos, adquirindo experiência prática com
+          servidores, redes, sistemas operacionais e aplicações.
+        lesson: Entender ambientes de implantação e falhas entre sistemas formou a
+          base do meu trabalho posterior em arquitetura de software, DevOps, infraestrutura
+          como código e CI/CD.
+        metrics:
+        - value: AD
+          label: DOMÍNIOS WINDOWS
+        - value: DNS
+          label: SERVIÇOS LINUX
+        - value: PHP
+          label: ACOMPANHAMENTO DE PROCESSOS
+      es:
+        labels:
+          challenge: DESAFÍO
+          role: FUNCIÓN
+          approach: ENFOQUE
+          impact: IMPACTO
+          lesson: LECCIÓN
+        role: Soporte de Infraestructura / Desarrollo Web
+        challenge: Mantener en funcionamiento servicios de TI del sector público en
+          entornos mixtos de servidores y redes, mientras modernizaba sistemas y creaba
+          herramientas internas para necesidades operativas.
+        approach:
+        - Apoyé la migración de Windows NT a Windows 2000 Server y administré dominios
+          Windows y Active Directory.
+        - Implementé y mantuve servicios DNS en Linux, apoyé sistemas de correo en
+          Solaris y diagnostiqué problemas de conectividad TCP/IP, seguridad de red
+          y usuarios.
+        - Desarrollé una aplicación en PHP y MySQL para seguir el estado de procesos,
+          conectando la entrega de software con las necesidades del negocio y de la
+          infraestructura.
+        impact: Apoyé servicios esenciales de infraestructura y entregué una herramienta
+          interna de seguimiento de procesos, adquiriendo experiencia práctica con
+          servidores, redes, sistemas operativos y aplicaciones.
+        lesson: Comprender los entornos de despliegue y los fallos entre sistemas
+          sentó las bases de mi trabajo posterior en arquitectura de software, DevOps,
+          infraestructura como código y CI/CD.
+        metrics:
+        - value: AD
+          label: DOMINIOS WINDOWS
+        - value: DNS
+          label: SERVICIOS LINUX
+        - value: PHP
+          label: SEGUIMIENTO DE PROCESOS

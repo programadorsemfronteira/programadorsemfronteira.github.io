@@ -5,3 +5,9 @@ src/_site
 vendor
 .bundle
 .DS_Store
+node_modules
+.next
+out
+tsconfig.tsbuildinfo
+
+.rocketicons-cache/

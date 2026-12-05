@@ -1,0 +1,27 @@
+@import "tailwindcss";
+@plugin "@rocketicons/tailwind";
+
+@media (min-width: 801px) {
+  .editorial-split > :first-child { position: sticky; top: 96px; align-self: start; }
+}
+
+.portfolio-work .tag-explorer { display: block; padding: 0; border: 0; }
+.portfolio-work .tag-explorer > .project-tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 30px max(5vw, 40px); border-top: 1px solid #e2e3e5; border-bottom: 1px solid #e2e3e5; }
+.portfolio-work .tag-explorer > .project-tags button { border: 1px solid #cccdd0; background: #fff; padding: 6px 9px; font: 12px/1.2 "Courier New", monospace; color: #3d4046; }
+.portfolio-work .tag-explorer > .project-tags button[aria-pressed="true"] { border-color: #9a551c; background: #9a551c; color: #fff; }
+.portfolio-work .tag-explorer > .work-list { width: min(1260px, 100%); margin: 0 auto; padding: 0; }
+.portfolio-work .tag-explorer > .work-list article { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(220px, .75fr); gap: 22px 48px; width: 100%; min-height: 0; padding: 42px max(5vw, 40px); border-bottom: 1px solid #e2e3e5; }
+.portfolio-work .tag-explorer > .work-list article header { grid-column: 1; }
+.portfolio-work .tag-explorer > .work-list article h2 { margin: 10px 0 0; font-size: clamp(30px, 4vw, 48px); line-height: 1; letter-spacing: -.045em; }
+.portfolio-work .tag-explorer > .work-list article > p:first-of-type { grid-column: 1; margin: 0; color: #4e5057; font-size: 16px; line-height: 1.6; }
+.portfolio-work .tag-explorer > .work-list article > p:nth-of-type(2) { grid-column: 2; grid-row: 1; margin: 0; color: #9a551c; font: 700 12px/1.5 "Courier New", monospace; letter-spacing: .08em; }
+.portfolio-work .tag-explorer > .work-list article .project-tags { grid-column: 2; margin: 0; align-self: start; }
+.portfolio-work .tag-explorer > .work-list article .text-link { grid-column: 2; align-self: end; }
+
+@media (max-width: 800px) {
+  .portfolio-work .tag-explorer > .project-tags { padding: 24px; }
+  .portfolio-work .tag-explorer > .work-list article { grid-template-columns: 1fr; gap: 18px; padding: 30px 24px; }
+  .portfolio-work .tag-explorer > .work-list article > p:first-of-type, .portfolio-work .tag-explorer > .work-list article > p:nth-of-type(2), .portfolio-work .tag-explorer > .work-list article .project-tags, .portfolio-work .tag-explorer > .work-list article .text-link { grid-column: 1; grid-row: auto; }
+}
+
+@media (max-width: 800px) { .editorial-split > :first-child { position: static !important; } }
