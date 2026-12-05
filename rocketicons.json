@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "catalogVersion": "0.4.0",
+  "target": "react",
+  "language": "ts",
+  "outputPath": "src/ri",
+  "icons": {
+    "@bs/bs-linkedin": {
+      "component": "BsLinkedin",
+      "path": "src/ri/icons/bs-linkedin.tsx",
+      "sha256": "584a5751bf5ae2af09659056c7d49089607dd6f1f9b6801b2ba3fad18b1fe90a",
+      "hashAlgorithm": "tokens-v1",
+      "collection": "bs",
+      "licenseUrl": "https://opensource.org/licenses/MIT"
+    },
+    "@bs/bs-github": {
+      "component": "BsGithub",
+      "path": "src/ri/icons/bs-github.tsx",
+      "sha256": "b73e05b97b931ffb7287e97a281759bd578baf965054be48bb5ef4038d24e61b",
+      "hashAlgorithm": "tokens-v1",
+      "collection": "bs",
+      "licenseUrl": "https://opensource.org/licenses/MIT"
+    },
+    "@bs/bs-arrow-up-right": {
+      "component": "BsArrowUpRight",
+      "path": "src/ri/icons/bs-arrow-up-right.tsx",
+      "sha256": "6df24aaac9b88badeed60cc4dd1c1d1cb4b4aef30763529332c97faea5cb25a4",
+      "hashAlgorithm": "tokens-v1",
+      "collection": "bs",
+      "licenseUrl": "https://opensource.org/licenses/MIT"
+    },
+    "@bs/bs-arrow-left": {
+      "component": "BsArrowLeft",
+      "path": "src/ri/icons/bs-arrow-left.tsx",
+      "sha256": "261c95bb109ef50d66e2e2465c950512cca34af5723ec50334e24d5be3fb10c7",
+      "hashAlgorithm": "tokens-v1",
+      "collection": "bs",
+      "licenseUrl": "https://opensource.org/licenses/MIT"
+    },
+    "@bs/bs-arrow-right": {
+      "component": "BsArrowRight",
+      "path": "src/ri/icons/bs-arrow-right.tsx",
+      "sha256": "f05033365512e4ad5fcc164b247ac504c5dc6ffcfa37e975a87219991fadb711",
+      "hashAlgorithm": "tokens-v1",
+      "collection": "bs",
+      "licenseUrl": "https://opensource.org/licenses/MIT"
+    },
+    "@bs/bs-list": {
+      "component": "BsList",
+      "path": "src/ri/icons/bs-list.tsx",
+      "sha256": "8d7572587d942006598945c40c66033075ac4c18727962bd2e4e142a979b8b1b",
+      "hashAlgorithm": "tokens-v1",
+      "collection": "bs",
+      "licenseUrl": "https://opensource.org/licenses/MIT"
+    }
+  },
+  "stylesheetPath": "app/globals.css"
+}

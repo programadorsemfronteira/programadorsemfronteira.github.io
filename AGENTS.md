@@ -69,3 +69,16 @@ parentheses, a colon, or a full stop instead. Use a regular hyphen for compact
 date ranges. Before completing copy or localization work, build the site, run
 `ruby test/content_localization_test.rb`, and search the source and generated
 site for Unicode U+2014.
+
+## Portfolio icons
+
+Use Rocketicons for every new UI icon. Search the catalog and reuse an installed
+component first. Add catalog matches through the Rocketicons CLI or MCP and
+version the generated components and manifest.
+
+For bespoke artwork, add a project-local component under `src/ri/icons/custom/`
+using the generated Rocketicons web core. Document its source and license where
+applicable. Keep custom entries outside the CLI-managed manifest. Hide decorative
+icons from assistive technology and localize the accessible names of controls.
+
+Keep the `JA` monogram and the header's `IN` label as text.
